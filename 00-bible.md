@@ -69,6 +69,8 @@ The full graph is in `book-graph.md`. The machine-readable version is `book-grap
 
 Pairwise is only rank 2. The complete structure is the Boolean lattice B8 in `book-combinatorics.md`: 256 subsets, 255 nonempty jurisdictions, 1,024 cover relations, and 109,601 ordered selections. The empty set is the unindexed jurisdiction the Palace cannot see. A cover is the moment one book enters or leaves; ascending asserts, descending subtracts. A scene should change rank, not merely occupy one.
 
+Each subset in `book-combinatorics.json` is not just a set of ids. It has a jurisdiction name, a state, a governing question, an argument load, the internal arguments it must hold, and the books it excludes. Each cover has an assertion, a subtraction, the book that resists, and the price of going back. Those fields are the story constraints; the counts are only the inventory.
+
 ### The Bible
 - **Carrier:** Baek Seo-ah, hospice nurse.
 - **Domain:** personal address, grace, resurrection, the Word.

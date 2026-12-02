@@ -24,8 +24,10 @@
       "all_subsets": 256,
       "nonempty_subsets": 255,
       "cover_relations": 1024,
+      "internal_argument_instances": 1792,
       "ordered_selections_including_empty": 109601,
-      "full_orderings": 40320
+      "full_orderings": 40320,
+      "semantic_layer": "Every subset is a named jurisdiction; every cover is a two-way event with resistance and cost."
     }
   },
   "nodes": [

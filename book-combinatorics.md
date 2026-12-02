@@ -4,6 +4,25 @@
 
 A pair is a scene. A subset is a jurisdiction. A cover is a plot event. An ordering is a prophecy that has not yet been filed.
 
+The counts are not the point. The point is that every one of the 256 subsets has a **state**, a **governing question**, and an **argument load**, and every one of the 1,024 covers has an **assertion**, a **resistance**, and a **price**. The lattice is meaningful because it is derived from the books' actual claims, limits, and costs.
+
+## What makes a node meaningful
+
+A subset is not "the books that happen to be present." It is a jurisdiction with:
+
+| Field | What it answers | Example: `bible+tripitaka+tao` |
+| --- | --- | --- |
+| `jurisdiction` | What would the Palace call this room? | The 3-Book Council: Bible, Tripitaka, and Tao |
+| `state` | Which verbs are acting on reality? | Reality is being addressed, emptied, and subtracted at once. |
+| `governing_question` | Which internal argument must the scene foreground? | Buddhist emptiness ends suffering; Tao emptiness makes room. |
+| `argument_load` | How many disagreements must be held at once? | 3 (`C(3,2)`) |
+| `focus` | Which single edge is the lens? | Tao / Tripitaka: two emptinesses |
+| `excluded` | What is this jurisdiction defined against? | Quran, Gita, Avesta, Edda, Popol Vuh |
+| `scene_prompt` | What beat makes the state visible? | Beop-jin asks whether the self is included; the Tao book says nothing. |
+| `internal_arguments` | What are all the pairwise arguments inside the subset? | Bible/Tripitaka, Bible/Tao, Tripitaka/Tao |
+
+The generator derives these fields from `book-graph.json`. They are not a separate hand-written list, so all 256 nodes stay consistent when the base graph changes.
+
 ## The layers
 
 | Layer | Object | Count | Story use |
@@ -14,6 +33,7 @@ A pair is a scene. A subset is a jurisdiction. A cover is a plot event. An order
 | Subset lattice | subsets | 256 | the books currently in force |
 | Nonempty subsets | subsets without ∅ | 255 | every filed jurisdiction |
 | Cover relations | add/remove one book | 1,024 | the turn that changes a scene |
+| Internal arguments | pairwise arguments inside all subsets | 1,792 | every disagreement the lattice must hold |
 | Ordered selections | lists of any length, no repeats | 109,601 | every possible reading sequence |
 | Full orderings | permutations of all eight | 40,320 | `8!`; every complete reading |
 
@@ -72,6 +92,22 @@ A cover is a pair `(S, S ∪ {b})` where `b` is not already in `S`. There are ei
 
 Every cover is reversible. The Palace experiences it as a book entering. Han Yul experiences it as a name leaving.
 
+### What a cover means
+
+Each cover stores both directions, so it can be played as an assertion or a subtraction.
+
+| Field | What it answers | Example: `bible+tao` → `bible+tripitaka+tao` |
+| --- | --- | --- |
+| `assertion` | What happens when the book enters? | Tripitaka enters. Emptiness is imposed; the self that would own the jurisdiction is not found. |
+| `subtraction` | What happens when the book leaves? | Tripitaka leaves. Emptiness withdraws; a self hurries back to claim the room. |
+| `resisted_by` | Which book already in the room pushes back? | Tao, through the two-emptinesses edge |
+| `fault_line` | What is the argument? | Buddhist emptiness ends suffering; Tao emptiness makes room. |
+| `scene_beat` | What happens on the page? | Beop-jin asks whether the self is included; the Tao book says nothing. |
+| `reverse_cost` | What does the subtraction cost? | Lose the ability to want. |
+| `meaning` | What is the event in one sentence? | Assertion: Tripitaka enters Bible / Tao. Reverse: Tripitaka leaves the three-book council. Price: lose the ability to want. |
+
+The entering book is resisted by Tao if Tao is already present. If Tao is the one entering, Tripitaka resists first when present, then Bible, Quran, Gita, Avesta, Edda, and Popol Vuh. Otherwise the earliest book resists. That is a story rule, not a graph rule: the unindexed text is the one that destabilizes every room it enters.
+
 ## The empty set
 
 ∅ is not absence. It is the state after subtraction, before any book has asserted itself. The Palace cannot file it because a file requires a name, and there is nothing on the label.
@@ -80,19 +116,18 @@ It has eight outgoing covers: any one book can step into the silence. It has no 
 
 A scene at ∅ is a scene where the world waits to be named. A scene leaving ∅ is the first assertion. A scene returning to ∅ is Han Yul's gift at full strength.
 
-## Cover scenes already in the manuscript
+## Meaningful covers already in the manuscript
 
-| Cover | Scene |
-| --- | --- |
-| ∅ → `tao` | The unindexed eighth book chooses Han Yul in `01-the-book-in-the-ribs.md`. |
-| `tao` → `tao+bible` | Han Yul tries to translate *I AM*; the book removes the pronoun. |
-| `tao+bible` → `tao+bible+tripitaka` | Beop-jin asks whether the self is included; the person/no-self argument becomes a three-way crisis in `04-the-assembly-of-no-self.md`. |
-| six books → seven books | The Palace fills its seven slots and convenes the Council of Books. |
-| seven books → all eight | The forced reading becomes a jurisdictional overlap. The Palace wants a manifestation. |
-| all eight → seven books | Han Yul subtracts the name *council*. The rank drops; he loses *peace*. |
-| any `S ∪ {b}` → `S` | The general shape of every subtraction scene. The book leaves; the world remains. |
+| Cover | Enters / leaves | Resisted by | Scene |
+| --- | --- | --- | --- |
+| ∅ → `tao` | Tao enters | none; first assertion | The unindexed eighth book chooses Han Yul in `01-the-book-in-the-ribs.md`. |
+| `bible+tao` → `bible+tripitaka+tao` | Tripitaka enters | Tao, through two emptinesses | Beop-jin asks whether the self is included; the person/no-self argument becomes a three-way crisis in `04-the-assembly-of-no-self.md`. |
+| six books → seven books | the seventh book enters | the entering book's strongest rival | The Palace fills its seven slots and convenes the Council of Books. |
+| seven books → all eight | the eighth book enters | the entering book's strongest rival | The forced reading becomes a jurisdictional overlap. The Palace wants a manifestation. |
+| all eight → seven books | the eighth book is subtracted | Han Yul, carrying Tao | Han Yul subtracts the name *council*. The rank drops; he loses *peace*. |
+| any `S ∪ {b}` → `S` | `b` is subtracted | `b`'s own limit | The general shape of every subtraction scene. The book leaves; the world remains. |
 
-Rule: **ascend to assert, descend to subtract.** A chapter that never changes rank is worldbuilding. A chapter that changes rank is plot.
+Rule: **ascend to assert, descend to subtract.** A chapter that never changes rank is worldbuilding. A chapter that changes rank is plot. A cover with no resistance is exposition; a cover with resistance is a scene.
 
 ## Counting the orders
 
@@ -108,13 +143,29 @@ Subsets tell us *which* books are present. Orders tell us *who reads whom first*
 
 The JSON enumerates the 256 subsets and 1,024 covers. The ordered counts are computed by the generator rather than written out as 109,601 separate records; each ordered selection is a permutation of one stored subset. The Palace can file 28 arguments. It cannot file 109,601 readings. That is the opening.
 
+## What an order means
+
+An order is not a list. It is a path of upward covers. The first book makes the first assertion; each later book enters a jurisdiction already shaped by the books before it.
+
+Example order: `tao → bible → tripitaka`.
+
+1. `∅ → tao`: the unindexed book makes the first assertion. No prior book resists.
+2. `tao → bible+tao`: the Bible enters. Tao resists through *names / refuses to name*; Han Yul tries to translate *I AM* and the book removes the pronoun.
+3. `bible+tao → bible+tripitaka+tao`: the Tripitaka enters. Tao resists through *two emptinesses*; Beop-jin asks whether the self is included.
+
+The same three books in the order `bible → tao → tripitaka` begin with personal address, so the first argument is different. The set is the same; the reading is not. That is why `8!` counts orders rather than edges.
+
+A Hamiltonian cycle returns to the first book. Its meaning is that the last book is read under the first book's jurisdiction.
+
 ## Machine-readable layer
 
 | File | Role |
 | --- | --- |
 | `book-graph.json` | the 8 base nodes and 28 pairwise argument edges |
-| `build_book_combinatorics.py` | expands the base graph into B8 |
-| `book-combinatorics.json` | 256 subsets, 1,024 covers, and all counting data |
+| `build_book_combinatorics.py` | expands the base graph into B8 and derives the semantics |
+| `book-combinatorics.json` | 256 semantic jurisdictions, 1,024 two-way covers, and all counting data |
+
+Each subset includes `jurisdiction`, `state`, `governing_question`, `scene_prompt`, `focus`, `argument_load`, `internal_arguments`, and `excluded`. Each cover includes `assertion`, `subtraction`, `resisted_by`, `fault_line`, `scene_beat`, `reverse_cost`, and `meaning`.
 
 Regenerate it from the repository root:
 
@@ -122,14 +173,32 @@ Regenerate it from the repository root:
 python3 build_book_combinatorics.py
 ```
 
-The generator is deterministic and reads only local files. It prints the subset count, cover count, and rank distribution so the lattice can be checked at a glance.
+The generator is deterministic and reads only local files. It prints the subset count, cover count, internal argument count, and rank distribution so the lattice can be checked at a glance.
+
+## The lattice is a state space, not a checklist
+
+You do not need to write 256 scenes. The 256 subsets are the possible jurisdictions; a chapter walks a path through them. Most subsets are unused potential.
+
+The semantic layer means that any subset you land on tells you:
+
+- what reality is doing (`state`),
+- which argument is live (`governing_question`),
+- how many disagreements must be held at once (`argument_load`),
+- which books are excluded (`excluded`),
+- and what it costs to leave (`reverse_cost` on the outgoing cover).
+
+The 1,024 covers are not 1,024 chapters either. They are the possible turns. A chapter uses one or two, and the rest remain pressure.
 
 ## How to use this in a chapter
 
 1. Choose a subset `S`: which books are in force.
-2. Choose a cover: which single book enters or leaves.
-3. Put the entering book's carrier under the exiting book's jurisdiction.
-4. Do not synthesize the difference. Change the rank instead.
-5. If the scene needs a sequence rather than a state, use an order from `8!`, not an edge from the pairwise graph.
+2. Read `S.jurisdiction` and `S.state`: what the room is called and what it is doing to reality.
+3. Read `S.governing_question` and `S.internal_arguments`: these are the disagreements the scene must hold, not solve.
+4. Choose a cover: which single book enters or leaves.
+5. Read the cover's `assertion` or `subtraction`, then let `resisted_by` speak first.
+6. Charge `reverse_cost` before descending. A subtraction that costs nothing is not Han Yul's gift.
+7. If the scene needs a sequence rather than a state, use an order from `8!`, not an edge from the pairwise graph.
 
 The Tao node is not the winning node. It is the node that moves the lattice down. The goal of the story is not to add the eighth book to the index. It is to make the index unnecessary.
+
+The Palace can enumerate the jurisdictions. It cannot inhabit them.

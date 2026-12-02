@@ -12,9 +12,9 @@ A Tao Te Ching translator dies, wakes in the Head Realm, and discovers that the 
 | `00-bible.md` | Story bible: cast, the seven books, the Future King, the Guide, the prophecy, and the rules of manifestation. |
 | `book-graph.md` | The complete pairwise book graph: eight nodes, twenty-eight argument edges, and `8! = 40,320` possible readings. |
 | `book-graph.json` | The same graph as structured data, including factorial reading counts and a pointer to the lattice. |
-| `book-combinatorics.md` | The full Boolean lattice: all 256 subsets, 1,024 cover relations, and the scene rules. |
-| `book-combinatorics.json` | Structured subsets and covers, generated from `book-graph.json`. |
-| `build_book_combinatorics.py` | Regenerates the combinatorics from the base graph. |
+| `book-combinatorics.md` | The semantic Boolean lattice: 256 named jurisdictions, 1,024 two-way covers, and the scene rules. |
+| `book-combinatorics.json` | Structured semantic subsets and covers, generated from `book-graph.json`. |
+| `build_book_combinatorics.py` | Regenerates the combinatorics and semantic annotations from the base graph. |
 | `01-the-book-in-the-ribs.md` | Chapter one. |
 | `02-the-man-upstairs.md` | Chapter two. |
 | `03-the-still-small-voice.md` | Chapter three. The Taxidermists arrive to file the miracle, and a voice they cannot index refuses them. |
