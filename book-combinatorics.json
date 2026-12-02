@@ -1,0 +1,8014 @@
+{
+  "title": "RToC Book Combinatorics",
+  "principle": "A pair is a scene. A subset is a jurisdiction. The empty set is the unindexed. Adding or removing one book changes the reading.",
+  "base_books": [
+    {
+      "id": "bible",
+      "label": "Bible",
+      "book": "The Bible",
+      "carrier": "Baek Seo-ah"
+    },
+    {
+      "id": "quran",
+      "label": "Quran",
+      "book": "The Quran",
+      "carrier": "Yusuf Kim"
+    },
+    {
+      "id": "tripitaka",
+      "label": "Tripitaka",
+      "book": "The Tripitaka",
+      "carrier": "Ven. Beop-jin"
+    },
+    {
+      "id": "gita",
+      "label": "Gita",
+      "book": "The Bhagavad Gita",
+      "carrier": "Priya Seo"
+    },
+    {
+      "id": "avesta",
+      "label": "Avesta",
+      "book": "The Avesta",
+      "carrier": "Farah Mun"
+    },
+    {
+      "id": "edda",
+      "label": "Edda",
+      "book": "The Poetic Edda",
+      "carrier": "Ragnar Han"
+    },
+    {
+      "id": "popol",
+      "label": "Popol Vuh",
+      "book": "The Popol Vuh",
+      "carrier": "Mina Ixchel"
+    },
+    {
+      "id": "tao",
+      "label": "Tao",
+      "book": "The Tao Te Ching",
+      "carrier": "Han Yul"
+    }
+  ],
+  "counts": {
+    "base_books": 8,
+    "all_subsets": 256,
+    "nonempty_subsets": 255,
+    "empty_set": 1,
+    "by_size": {
+      "0": 1,
+      "1": 8,
+      "2": 28,
+      "3": 56,
+      "4": 70,
+      "5": 56,
+      "6": 28,
+      "7": 8,
+      "8": 1
+    },
+    "cover_relations": 1024,
+    "ordered_selections_including_empty": 109601,
+    "ordered_selections_nonempty": 109600,
+    "full_orderings": 40320
+  },
+  "subsets": [
+    {
+      "id": "empty",
+      "rank": 0,
+      "books": [],
+      "label": "∅"
+    },
+    {
+      "id": "bible",
+      "rank": 1,
+      "books": [
+        "bible"
+      ],
+      "label": "Bible"
+    },
+    {
+      "id": "quran",
+      "rank": 1,
+      "books": [
+        "quran"
+      ],
+      "label": "Quran"
+    },
+    {
+      "id": "tripitaka",
+      "rank": 1,
+      "books": [
+        "tripitaka"
+      ],
+      "label": "Tripitaka"
+    },
+    {
+      "id": "gita",
+      "rank": 1,
+      "books": [
+        "gita"
+      ],
+      "label": "Gita"
+    },
+    {
+      "id": "avesta",
+      "rank": 1,
+      "books": [
+        "avesta"
+      ],
+      "label": "Avesta"
+    },
+    {
+      "id": "edda",
+      "rank": 1,
+      "books": [
+        "edda"
+      ],
+      "label": "Edda"
+    },
+    {
+      "id": "popol",
+      "rank": 1,
+      "books": [
+        "popol"
+      ],
+      "label": "Popol Vuh"
+    },
+    {
+      "id": "tao",
+      "rank": 1,
+      "books": [
+        "tao"
+      ],
+      "label": "Tao"
+    },
+    {
+      "id": "bible+quran",
+      "rank": 2,
+      "books": [
+        "bible",
+        "quran"
+      ],
+      "label": "Bible + Quran"
+    },
+    {
+      "id": "bible+tripitaka",
+      "rank": 2,
+      "books": [
+        "bible",
+        "tripitaka"
+      ],
+      "label": "Bible + Tripitaka"
+    },
+    {
+      "id": "bible+gita",
+      "rank": 2,
+      "books": [
+        "bible",
+        "gita"
+      ],
+      "label": "Bible + Gita"
+    },
+    {
+      "id": "bible+avesta",
+      "rank": 2,
+      "books": [
+        "bible",
+        "avesta"
+      ],
+      "label": "Bible + Avesta"
+    },
+    {
+      "id": "bible+edda",
+      "rank": 2,
+      "books": [
+        "bible",
+        "edda"
+      ],
+      "label": "Bible + Edda"
+    },
+    {
+      "id": "bible+popol",
+      "rank": 2,
+      "books": [
+        "bible",
+        "popol"
+      ],
+      "label": "Bible + Popol Vuh"
+    },
+    {
+      "id": "bible+tao",
+      "rank": 2,
+      "books": [
+        "bible",
+        "tao"
+      ],
+      "label": "Bible + Tao"
+    },
+    {
+      "id": "quran+tripitaka",
+      "rank": 2,
+      "books": [
+        "quran",
+        "tripitaka"
+      ],
+      "label": "Quran + Tripitaka"
+    },
+    {
+      "id": "quran+gita",
+      "rank": 2,
+      "books": [
+        "quran",
+        "gita"
+      ],
+      "label": "Quran + Gita"
+    },
+    {
+      "id": "quran+avesta",
+      "rank": 2,
+      "books": [
+        "quran",
+        "avesta"
+      ],
+      "label": "Quran + Avesta"
+    },
+    {
+      "id": "quran+edda",
+      "rank": 2,
+      "books": [
+        "quran",
+        "edda"
+      ],
+      "label": "Quran + Edda"
+    },
+    {
+      "id": "quran+popol",
+      "rank": 2,
+      "books": [
+        "quran",
+        "popol"
+      ],
+      "label": "Quran + Popol Vuh"
+    },
+    {
+      "id": "quran+tao",
+      "rank": 2,
+      "books": [
+        "quran",
+        "tao"
+      ],
+      "label": "Quran + Tao"
+    },
+    {
+      "id": "tripitaka+gita",
+      "rank": 2,
+      "books": [
+        "tripitaka",
+        "gita"
+      ],
+      "label": "Tripitaka + Gita"
+    },
+    {
+      "id": "tripitaka+avesta",
+      "rank": 2,
+      "books": [
+        "tripitaka",
+        "avesta"
+      ],
+      "label": "Tripitaka + Avesta"
+    },
+    {
+      "id": "tripitaka+edda",
+      "rank": 2,
+      "books": [
+        "tripitaka",
+        "edda"
+      ],
+      "label": "Tripitaka + Edda"
+    },
+    {
+      "id": "tripitaka+popol",
+      "rank": 2,
+      "books": [
+        "tripitaka",
+        "popol"
+      ],
+      "label": "Tripitaka + Popol Vuh"
+    },
+    {
+      "id": "tripitaka+tao",
+      "rank": 2,
+      "books": [
+        "tripitaka",
+        "tao"
+      ],
+      "label": "Tripitaka + Tao"
+    },
+    {
+      "id": "gita+avesta",
+      "rank": 2,
+      "books": [
+        "gita",
+        "avesta"
+      ],
+      "label": "Gita + Avesta"
+    },
+    {
+      "id": "gita+edda",
+      "rank": 2,
+      "books": [
+        "gita",
+        "edda"
+      ],
+      "label": "Gita + Edda"
+    },
+    {
+      "id": "gita+popol",
+      "rank": 2,
+      "books": [
+        "gita",
+        "popol"
+      ],
+      "label": "Gita + Popol Vuh"
+    },
+    {
+      "id": "gita+tao",
+      "rank": 2,
+      "books": [
+        "gita",
+        "tao"
+      ],
+      "label": "Gita + Tao"
+    },
+    {
+      "id": "avesta+edda",
+      "rank": 2,
+      "books": [
+        "avesta",
+        "edda"
+      ],
+      "label": "Avesta + Edda"
+    },
+    {
+      "id": "avesta+popol",
+      "rank": 2,
+      "books": [
+        "avesta",
+        "popol"
+      ],
+      "label": "Avesta + Popol Vuh"
+    },
+    {
+      "id": "avesta+tao",
+      "rank": 2,
+      "books": [
+        "avesta",
+        "tao"
+      ],
+      "label": "Avesta + Tao"
+    },
+    {
+      "id": "edda+popol",
+      "rank": 2,
+      "books": [
+        "edda",
+        "popol"
+      ],
+      "label": "Edda + Popol Vuh"
+    },
+    {
+      "id": "edda+tao",
+      "rank": 2,
+      "books": [
+        "edda",
+        "tao"
+      ],
+      "label": "Edda + Tao"
+    },
+    {
+      "id": "popol+tao",
+      "rank": 2,
+      "books": [
+        "popol",
+        "tao"
+      ],
+      "label": "Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka",
+      "rank": 3,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka"
+      ],
+      "label": "Bible + Quran + Tripitaka"
+    },
+    {
+      "id": "bible+quran+gita",
+      "rank": 3,
+      "books": [
+        "bible",
+        "quran",
+        "gita"
+      ],
+      "label": "Bible + Quran + Gita"
+    },
+    {
+      "id": "bible+quran+avesta",
+      "rank": 3,
+      "books": [
+        "bible",
+        "quran",
+        "avesta"
+      ],
+      "label": "Bible + Quran + Avesta"
+    },
+    {
+      "id": "bible+quran+edda",
+      "rank": 3,
+      "books": [
+        "bible",
+        "quran",
+        "edda"
+      ],
+      "label": "Bible + Quran + Edda"
+    },
+    {
+      "id": "bible+quran+popol",
+      "rank": 3,
+      "books": [
+        "bible",
+        "quran",
+        "popol"
+      ],
+      "label": "Bible + Quran + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tao",
+      "rank": 3,
+      "books": [
+        "bible",
+        "quran",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita",
+      "rank": 3,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita"
+      ],
+      "label": "Bible + Tripitaka + Gita"
+    },
+    {
+      "id": "bible+tripitaka+avesta",
+      "rank": 3,
+      "books": [
+        "bible",
+        "tripitaka",
+        "avesta"
+      ],
+      "label": "Bible + Tripitaka + Avesta"
+    },
+    {
+      "id": "bible+tripitaka+edda",
+      "rank": 3,
+      "books": [
+        "bible",
+        "tripitaka",
+        "edda"
+      ],
+      "label": "Bible + Tripitaka + Edda"
+    },
+    {
+      "id": "bible+tripitaka+popol",
+      "rank": 3,
+      "books": [
+        "bible",
+        "tripitaka",
+        "popol"
+      ],
+      "label": "Bible + Tripitaka + Popol Vuh"
+    },
+    {
+      "id": "bible+tripitaka+tao",
+      "rank": 3,
+      "books": [
+        "bible",
+        "tripitaka",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Tao"
+    },
+    {
+      "id": "bible+gita+avesta",
+      "rank": 3,
+      "books": [
+        "bible",
+        "gita",
+        "avesta"
+      ],
+      "label": "Bible + Gita + Avesta"
+    },
+    {
+      "id": "bible+gita+edda",
+      "rank": 3,
+      "books": [
+        "bible",
+        "gita",
+        "edda"
+      ],
+      "label": "Bible + Gita + Edda"
+    },
+    {
+      "id": "bible+gita+popol",
+      "rank": 3,
+      "books": [
+        "bible",
+        "gita",
+        "popol"
+      ],
+      "label": "Bible + Gita + Popol Vuh"
+    },
+    {
+      "id": "bible+gita+tao",
+      "rank": 3,
+      "books": [
+        "bible",
+        "gita",
+        "tao"
+      ],
+      "label": "Bible + Gita + Tao"
+    },
+    {
+      "id": "bible+avesta+edda",
+      "rank": 3,
+      "books": [
+        "bible",
+        "avesta",
+        "edda"
+      ],
+      "label": "Bible + Avesta + Edda"
+    },
+    {
+      "id": "bible+avesta+popol",
+      "rank": 3,
+      "books": [
+        "bible",
+        "avesta",
+        "popol"
+      ],
+      "label": "Bible + Avesta + Popol Vuh"
+    },
+    {
+      "id": "bible+avesta+tao",
+      "rank": 3,
+      "books": [
+        "bible",
+        "avesta",
+        "tao"
+      ],
+      "label": "Bible + Avesta + Tao"
+    },
+    {
+      "id": "bible+edda+popol",
+      "rank": 3,
+      "books": [
+        "bible",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+edda+tao",
+      "rank": 3,
+      "books": [
+        "bible",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Edda + Tao"
+    },
+    {
+      "id": "bible+popol+tao",
+      "rank": 3,
+      "books": [
+        "bible",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita",
+      "rank": 3,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita"
+      ],
+      "label": "Quran + Tripitaka + Gita"
+    },
+    {
+      "id": "quran+tripitaka+avesta",
+      "rank": 3,
+      "books": [
+        "quran",
+        "tripitaka",
+        "avesta"
+      ],
+      "label": "Quran + Tripitaka + Avesta"
+    },
+    {
+      "id": "quran+tripitaka+edda",
+      "rank": 3,
+      "books": [
+        "quran",
+        "tripitaka",
+        "edda"
+      ],
+      "label": "Quran + Tripitaka + Edda"
+    },
+    {
+      "id": "quran+tripitaka+popol",
+      "rank": 3,
+      "books": [
+        "quran",
+        "tripitaka",
+        "popol"
+      ],
+      "label": "Quran + Tripitaka + Popol Vuh"
+    },
+    {
+      "id": "quran+tripitaka+tao",
+      "rank": 3,
+      "books": [
+        "quran",
+        "tripitaka",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Tao"
+    },
+    {
+      "id": "quran+gita+avesta",
+      "rank": 3,
+      "books": [
+        "quran",
+        "gita",
+        "avesta"
+      ],
+      "label": "Quran + Gita + Avesta"
+    },
+    {
+      "id": "quran+gita+edda",
+      "rank": 3,
+      "books": [
+        "quran",
+        "gita",
+        "edda"
+      ],
+      "label": "Quran + Gita + Edda"
+    },
+    {
+      "id": "quran+gita+popol",
+      "rank": 3,
+      "books": [
+        "quran",
+        "gita",
+        "popol"
+      ],
+      "label": "Quran + Gita + Popol Vuh"
+    },
+    {
+      "id": "quran+gita+tao",
+      "rank": 3,
+      "books": [
+        "quran",
+        "gita",
+        "tao"
+      ],
+      "label": "Quran + Gita + Tao"
+    },
+    {
+      "id": "quran+avesta+edda",
+      "rank": 3,
+      "books": [
+        "quran",
+        "avesta",
+        "edda"
+      ],
+      "label": "Quran + Avesta + Edda"
+    },
+    {
+      "id": "quran+avesta+popol",
+      "rank": 3,
+      "books": [
+        "quran",
+        "avesta",
+        "popol"
+      ],
+      "label": "Quran + Avesta + Popol Vuh"
+    },
+    {
+      "id": "quran+avesta+tao",
+      "rank": 3,
+      "books": [
+        "quran",
+        "avesta",
+        "tao"
+      ],
+      "label": "Quran + Avesta + Tao"
+    },
+    {
+      "id": "quran+edda+popol",
+      "rank": 3,
+      "books": [
+        "quran",
+        "edda",
+        "popol"
+      ],
+      "label": "Quran + Edda + Popol Vuh"
+    },
+    {
+      "id": "quran+edda+tao",
+      "rank": 3,
+      "books": [
+        "quran",
+        "edda",
+        "tao"
+      ],
+      "label": "Quran + Edda + Tao"
+    },
+    {
+      "id": "quran+popol+tao",
+      "rank": 3,
+      "books": [
+        "quran",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Popol Vuh + Tao"
+    },
+    {
+      "id": "tripitaka+gita+avesta",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "gita",
+        "avesta"
+      ],
+      "label": "Tripitaka + Gita + Avesta"
+    },
+    {
+      "id": "tripitaka+gita+edda",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "gita",
+        "edda"
+      ],
+      "label": "Tripitaka + Gita + Edda"
+    },
+    {
+      "id": "tripitaka+gita+popol",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "gita",
+        "popol"
+      ],
+      "label": "Tripitaka + Gita + Popol Vuh"
+    },
+    {
+      "id": "tripitaka+gita+tao",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "gita",
+        "tao"
+      ],
+      "label": "Tripitaka + Gita + Tao"
+    },
+    {
+      "id": "tripitaka+avesta+edda",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "avesta",
+        "edda"
+      ],
+      "label": "Tripitaka + Avesta + Edda"
+    },
+    {
+      "id": "tripitaka+avesta+popol",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "avesta",
+        "popol"
+      ],
+      "label": "Tripitaka + Avesta + Popol Vuh"
+    },
+    {
+      "id": "tripitaka+avesta+tao",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "avesta",
+        "tao"
+      ],
+      "label": "Tripitaka + Avesta + Tao"
+    },
+    {
+      "id": "tripitaka+edda+popol",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "edda",
+        "popol"
+      ],
+      "label": "Tripitaka + Edda + Popol Vuh"
+    },
+    {
+      "id": "tripitaka+edda+tao",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "edda",
+        "tao"
+      ],
+      "label": "Tripitaka + Edda + Tao"
+    },
+    {
+      "id": "tripitaka+popol+tao",
+      "rank": 3,
+      "books": [
+        "tripitaka",
+        "popol",
+        "tao"
+      ],
+      "label": "Tripitaka + Popol Vuh + Tao"
+    },
+    {
+      "id": "gita+avesta+edda",
+      "rank": 3,
+      "books": [
+        "gita",
+        "avesta",
+        "edda"
+      ],
+      "label": "Gita + Avesta + Edda"
+    },
+    {
+      "id": "gita+avesta+popol",
+      "rank": 3,
+      "books": [
+        "gita",
+        "avesta",
+        "popol"
+      ],
+      "label": "Gita + Avesta + Popol Vuh"
+    },
+    {
+      "id": "gita+avesta+tao",
+      "rank": 3,
+      "books": [
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "label": "Gita + Avesta + Tao"
+    },
+    {
+      "id": "gita+edda+popol",
+      "rank": 3,
+      "books": [
+        "gita",
+        "edda",
+        "popol"
+      ],
+      "label": "Gita + Edda + Popol Vuh"
+    },
+    {
+      "id": "gita+edda+tao",
+      "rank": 3,
+      "books": [
+        "gita",
+        "edda",
+        "tao"
+      ],
+      "label": "Gita + Edda + Tao"
+    },
+    {
+      "id": "gita+popol+tao",
+      "rank": 3,
+      "books": [
+        "gita",
+        "popol",
+        "tao"
+      ],
+      "label": "Gita + Popol Vuh + Tao"
+    },
+    {
+      "id": "avesta+edda+popol",
+      "rank": 3,
+      "books": [
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "avesta+edda+tao",
+      "rank": 3,
+      "books": [
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Avesta + Edda + Tao"
+    },
+    {
+      "id": "avesta+popol+tao",
+      "rank": 3,
+      "books": [
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "edda+popol+tao",
+      "rank": 3,
+      "books": [
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita"
+    },
+    {
+      "id": "bible+quran+tripitaka+avesta",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "avesta"
+      ],
+      "label": "Bible + Quran + Tripitaka + Avesta"
+    },
+    {
+      "id": "bible+quran+tripitaka+edda",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "edda"
+      ],
+      "label": "Bible + Quran + Tripitaka + Edda"
+    },
+    {
+      "id": "bible+quran+tripitaka+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "popol"
+      ],
+      "label": "Bible + Quran + Tripitaka + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tripitaka+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Tao"
+    },
+    {
+      "id": "bible+quran+gita+avesta",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "avesta"
+      ],
+      "label": "Bible + Quran + Gita + Avesta"
+    },
+    {
+      "id": "bible+quran+gita+edda",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "edda"
+      ],
+      "label": "Bible + Quran + Gita + Edda"
+    },
+    {
+      "id": "bible+quran+gita+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "popol"
+      ],
+      "label": "Bible + Quran + Gita + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+gita+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "tao"
+      ],
+      "label": "Bible + Quran + Gita + Tao"
+    },
+    {
+      "id": "bible+quran+avesta+edda",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "avesta",
+        "edda"
+      ],
+      "label": "Bible + Quran + Avesta + Edda"
+    },
+    {
+      "id": "bible+quran+avesta+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "avesta",
+        "popol"
+      ],
+      "label": "Bible + Quran + Avesta + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+avesta+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "avesta",
+        "tao"
+      ],
+      "label": "Bible + Quran + Avesta + Tao"
+    },
+    {
+      "id": "bible+quran+edda+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Quran + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+edda+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Quran + Edda + Tao"
+    },
+    {
+      "id": "bible+quran+popol+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "quran",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita+avesta",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta"
+      ],
+      "label": "Bible + Tripitaka + Gita + Avesta"
+    },
+    {
+      "id": "bible+tripitaka+gita+edda",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "edda"
+      ],
+      "label": "Bible + Tripitaka + Gita + Edda"
+    },
+    {
+      "id": "bible+tripitaka+gita+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "popol"
+      ],
+      "label": "Bible + Tripitaka + Gita + Popol Vuh"
+    },
+    {
+      "id": "bible+tripitaka+gita+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Gita + Tao"
+    },
+    {
+      "id": "bible+tripitaka+avesta+edda",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "avesta",
+        "edda"
+      ],
+      "label": "Bible + Tripitaka + Avesta + Edda"
+    },
+    {
+      "id": "bible+tripitaka+avesta+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "avesta",
+        "popol"
+      ],
+      "label": "Bible + Tripitaka + Avesta + Popol Vuh"
+    },
+    {
+      "id": "bible+tripitaka+avesta+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "avesta",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Avesta + Tao"
+    },
+    {
+      "id": "bible+tripitaka+edda+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Tripitaka + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+tripitaka+edda+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Edda + Tao"
+    },
+    {
+      "id": "bible+tripitaka+popol+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "tripitaka",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+gita+avesta+edda",
+      "rank": 4,
+      "books": [
+        "bible",
+        "gita",
+        "avesta",
+        "edda"
+      ],
+      "label": "Bible + Gita + Avesta + Edda"
+    },
+    {
+      "id": "bible+gita+avesta+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "gita",
+        "avesta",
+        "popol"
+      ],
+      "label": "Bible + Gita + Avesta + Popol Vuh"
+    },
+    {
+      "id": "bible+gita+avesta+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "label": "Bible + Gita + Avesta + Tao"
+    },
+    {
+      "id": "bible+gita+edda+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "gita",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Gita + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+gita+edda+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "gita",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Gita + Edda + Tao"
+    },
+    {
+      "id": "bible+gita+popol+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "gita",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Gita + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+avesta+edda+popol",
+      "rank": 4,
+      "books": [
+        "bible",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+avesta+edda+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Avesta + Edda + Tao"
+    },
+    {
+      "id": "bible+avesta+popol+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+edda+popol+tao",
+      "rank": 4,
+      "books": [
+        "bible",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita+avesta",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta"
+      ],
+      "label": "Quran + Tripitaka + Gita + Avesta"
+    },
+    {
+      "id": "quran+tripitaka+gita+edda",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "edda"
+      ],
+      "label": "Quran + Tripitaka + Gita + Edda"
+    },
+    {
+      "id": "quran+tripitaka+gita+popol",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "popol"
+      ],
+      "label": "Quran + Tripitaka + Gita + Popol Vuh"
+    },
+    {
+      "id": "quran+tripitaka+gita+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Gita + Tao"
+    },
+    {
+      "id": "quran+tripitaka+avesta+edda",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "avesta",
+        "edda"
+      ],
+      "label": "Quran + Tripitaka + Avesta + Edda"
+    },
+    {
+      "id": "quran+tripitaka+avesta+popol",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "avesta",
+        "popol"
+      ],
+      "label": "Quran + Tripitaka + Avesta + Popol Vuh"
+    },
+    {
+      "id": "quran+tripitaka+avesta+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "avesta",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Avesta + Tao"
+    },
+    {
+      "id": "quran+tripitaka+edda+popol",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "edda",
+        "popol"
+      ],
+      "label": "Quran + Tripitaka + Edda + Popol Vuh"
+    },
+    {
+      "id": "quran+tripitaka+edda+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "edda",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Edda + Tao"
+    },
+    {
+      "id": "quran+tripitaka+popol+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "tripitaka",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+gita+avesta+edda",
+      "rank": 4,
+      "books": [
+        "quran",
+        "gita",
+        "avesta",
+        "edda"
+      ],
+      "label": "Quran + Gita + Avesta + Edda"
+    },
+    {
+      "id": "quran+gita+avesta+popol",
+      "rank": 4,
+      "books": [
+        "quran",
+        "gita",
+        "avesta",
+        "popol"
+      ],
+      "label": "Quran + Gita + Avesta + Popol Vuh"
+    },
+    {
+      "id": "quran+gita+avesta+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "label": "Quran + Gita + Avesta + Tao"
+    },
+    {
+      "id": "quran+gita+edda+popol",
+      "rank": 4,
+      "books": [
+        "quran",
+        "gita",
+        "edda",
+        "popol"
+      ],
+      "label": "Quran + Gita + Edda + Popol Vuh"
+    },
+    {
+      "id": "quran+gita+edda+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "gita",
+        "edda",
+        "tao"
+      ],
+      "label": "Quran + Gita + Edda + Tao"
+    },
+    {
+      "id": "quran+gita+popol+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "gita",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Gita + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+avesta+edda+popol",
+      "rank": 4,
+      "books": [
+        "quran",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Quran + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "quran+avesta+edda+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Quran + Avesta + Edda + Tao"
+    },
+    {
+      "id": "quran+avesta+popol+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+edda+popol+tao",
+      "rank": 4,
+      "books": [
+        "quran",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "tripitaka+gita+avesta+edda",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda"
+      ],
+      "label": "Tripitaka + Gita + Avesta + Edda"
+    },
+    {
+      "id": "tripitaka+gita+avesta+popol",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "gita",
+        "avesta",
+        "popol"
+      ],
+      "label": "Tripitaka + Gita + Avesta + Popol Vuh"
+    },
+    {
+      "id": "tripitaka+gita+avesta+tao",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "label": "Tripitaka + Gita + Avesta + Tao"
+    },
+    {
+      "id": "tripitaka+gita+edda+popol",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol"
+      ],
+      "label": "Tripitaka + Gita + Edda + Popol Vuh"
+    },
+    {
+      "id": "tripitaka+gita+edda+tao",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "gita",
+        "edda",
+        "tao"
+      ],
+      "label": "Tripitaka + Gita + Edda + Tao"
+    },
+    {
+      "id": "tripitaka+gita+popol+tao",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "gita",
+        "popol",
+        "tao"
+      ],
+      "label": "Tripitaka + Gita + Popol Vuh + Tao"
+    },
+    {
+      "id": "tripitaka+avesta+edda+popol",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Tripitaka + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "tripitaka+avesta+edda+tao",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Tripitaka + Avesta + Edda + Tao"
+    },
+    {
+      "id": "tripitaka+avesta+popol+tao",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Tripitaka + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "tripitaka+edda+popol+tao",
+      "rank": 4,
+      "books": [
+        "tripitaka",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Tripitaka + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "gita+avesta+edda+popol",
+      "rank": 4,
+      "books": [
+        "gita",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Gita + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "gita+avesta+edda+tao",
+      "rank": 4,
+      "books": [
+        "gita",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Gita + Avesta + Edda + Tao"
+    },
+    {
+      "id": "gita+avesta+popol+tao",
+      "rank": 4,
+      "books": [
+        "gita",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Gita + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "gita+edda+popol+tao",
+      "rank": 4,
+      "books": [
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Gita + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "avesta+edda+popol+tao",
+      "rank": 4,
+      "books": [
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+avesta",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Avesta"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+edda",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "edda"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Edda"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "popol"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+avesta+edda",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "avesta",
+        "edda"
+      ],
+      "label": "Bible + Quran + Tripitaka + Avesta + Edda"
+    },
+    {
+      "id": "bible+quran+tripitaka+avesta+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "avesta",
+        "popol"
+      ],
+      "label": "Bible + Quran + Tripitaka + Avesta + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tripitaka+avesta+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "avesta",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Avesta + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+edda+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Quran + Tripitaka + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tripitaka+edda+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Edda + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+gita+avesta+edda",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "avesta",
+        "edda"
+      ],
+      "label": "Bible + Quran + Gita + Avesta + Edda"
+    },
+    {
+      "id": "bible+quran+gita+avesta+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "avesta",
+        "popol"
+      ],
+      "label": "Bible + Quran + Gita + Avesta + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+gita+avesta+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "label": "Bible + Quran + Gita + Avesta + Tao"
+    },
+    {
+      "id": "bible+quran+gita+edda+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Quran + Gita + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+gita+edda+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Quran + Gita + Edda + Tao"
+    },
+    {
+      "id": "bible+quran+gita+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Gita + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+avesta+edda+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Quran + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+avesta+edda+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Quran + Avesta + Edda + Tao"
+    },
+    {
+      "id": "bible+quran+avesta+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "quran",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita+avesta+edda",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda"
+      ],
+      "label": "Bible + Tripitaka + Gita + Avesta + Edda"
+    },
+    {
+      "id": "bible+tripitaka+gita+avesta+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "popol"
+      ],
+      "label": "Bible + Tripitaka + Gita + Avesta + Popol Vuh"
+    },
+    {
+      "id": "bible+tripitaka+gita+avesta+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Gita + Avesta + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita+edda+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Tripitaka + Gita + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+tripitaka+gita+edda+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Gita + Edda + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Gita + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+tripitaka+avesta+edda+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Tripitaka + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+tripitaka+avesta+edda+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Avesta + Edda + Tao"
+    },
+    {
+      "id": "bible+tripitaka+avesta+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+tripitaka+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "tripitaka",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+gita+avesta+edda+popol",
+      "rank": 5,
+      "books": [
+        "bible",
+        "gita",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Gita + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+gita+avesta+edda+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "gita",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Gita + Avesta + Edda + Tao"
+    },
+    {
+      "id": "bible+gita+avesta+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "gita",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Gita + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+gita+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Gita + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+avesta+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "bible",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita+avesta+edda",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda"
+      ],
+      "label": "Quran + Tripitaka + Gita + Avesta + Edda"
+    },
+    {
+      "id": "quran+tripitaka+gita+avesta+popol",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "popol"
+      ],
+      "label": "Quran + Tripitaka + Gita + Avesta + Popol Vuh"
+    },
+    {
+      "id": "quran+tripitaka+gita+avesta+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Gita + Avesta + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita+edda+popol",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol"
+      ],
+      "label": "Quran + Tripitaka + Gita + Edda + Popol Vuh"
+    },
+    {
+      "id": "quran+tripitaka+gita+edda+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "edda",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Gita + Edda + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita+popol+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Gita + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+avesta+edda+popol",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Quran + Tripitaka + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "quran+tripitaka+avesta+edda+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Avesta + Edda + Tao"
+    },
+    {
+      "id": "quran+tripitaka+avesta+popol+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "tripitaka",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+gita+avesta+edda+popol",
+      "rank": 5,
+      "books": [
+        "quran",
+        "gita",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Quran + Gita + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "quran+gita+avesta+edda+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "gita",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Quran + Gita + Avesta + Edda + Tao"
+    },
+    {
+      "id": "quran+gita+avesta+popol+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "gita",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Gita + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+gita+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Gita + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+avesta+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "quran",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "tripitaka+gita+avesta+edda+popol",
+      "rank": 5,
+      "books": [
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Tripitaka + Gita + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "tripitaka+gita+avesta+edda+tao",
+      "rank": 5,
+      "books": [
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Tripitaka + Gita + Avesta + Edda + Tao"
+    },
+    {
+      "id": "tripitaka+gita+avesta+popol+tao",
+      "rank": 5,
+      "books": [
+        "tripitaka",
+        "gita",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Tripitaka + Gita + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "tripitaka+gita+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Tripitaka + Gita + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "tripitaka+avesta+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "tripitaka",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Tripitaka + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "gita+avesta+edda+popol+tao",
+      "rank": 5,
+      "books": [
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Gita + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+avesta+edda",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Avesta + Edda"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+avesta+popol",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "popol"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Avesta + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+avesta+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Avesta + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+edda+popol",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+edda+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Edda + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+avesta+edda+popol",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Quran + Tripitaka + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tripitaka+avesta+edda+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Avesta + Edda + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+avesta+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+gita+avesta+edda+popol",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Quran + Gita + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+gita+avesta+edda+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Quran + Gita + Avesta + Edda + Tao"
+    },
+    {
+      "id": "bible+quran+gita+avesta+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Gita + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+gita+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Gita + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+avesta+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "quran",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita+avesta+edda+popol",
+      "rank": 6,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Tripitaka + Gita + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+tripitaka+gita+avesta+edda+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Gita + Avesta + Edda + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita+avesta+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Gita + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Gita + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+tripitaka+avesta+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+gita+avesta+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "bible",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Gita + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita+avesta+edda+popol",
+      "rank": 6,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Quran + Tripitaka + Gita + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "quran+tripitaka+gita+avesta+edda+tao",
+      "rank": 6,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Gita + Avesta + Edda + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita+avesta+popol+tao",
+      "rank": 6,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Gita + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Gita + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+avesta+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "quran",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+gita+avesta+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "quran",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Gita + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "tripitaka+gita+avesta+edda+popol+tao",
+      "rank": 6,
+      "books": [
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Tripitaka + Gita + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "rank": 7,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Avesta + Edda + Popol Vuh"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "rank": 7,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Avesta + Edda + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "rank": 7,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Avesta + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "rank": 7,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "rank": 7,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+gita+avesta+edda+popol+tao",
+      "rank": 7,
+      "books": [
+        "bible",
+        "quran",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Gita + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "rank": 7,
+      "books": [
+        "bible",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Tripitaka + Gita + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "rank": 7,
+      "books": [
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Quran + Tripitaka + Gita + Avesta + Edda + Popol Vuh + Tao"
+    },
+    {
+      "id": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "rank": 8,
+      "books": [
+        "bible",
+        "quran",
+        "tripitaka",
+        "gita",
+        "avesta",
+        "edda",
+        "popol",
+        "tao"
+      ],
+      "label": "Bible + Quran + Tripitaka + Gita + Avesta + Edda + Popol Vuh + Tao"
+    }
+  ],
+  "covers": [
+    {
+      "source": "empty",
+      "target": "bible",
+      "added": "bible"
+    },
+    {
+      "source": "empty",
+      "target": "quran",
+      "added": "quran"
+    },
+    {
+      "source": "empty",
+      "target": "tripitaka",
+      "added": "tripitaka"
+    },
+    {
+      "source": "empty",
+      "target": "gita",
+      "added": "gita"
+    },
+    {
+      "source": "empty",
+      "target": "avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "empty",
+      "target": "edda",
+      "added": "edda"
+    },
+    {
+      "source": "empty",
+      "target": "popol",
+      "added": "popol"
+    },
+    {
+      "source": "empty",
+      "target": "tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible",
+      "target": "bible+quran",
+      "added": "quran"
+    },
+    {
+      "source": "bible",
+      "target": "bible+tripitaka",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible",
+      "target": "bible+gita",
+      "added": "gita"
+    },
+    {
+      "source": "bible",
+      "target": "bible+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "bible",
+      "target": "bible+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible",
+      "target": "bible+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible",
+      "target": "bible+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran",
+      "target": "bible+quran",
+      "added": "bible"
+    },
+    {
+      "source": "quran",
+      "target": "quran+tripitaka",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran",
+      "target": "quran+gita",
+      "added": "gita"
+    },
+    {
+      "source": "quran",
+      "target": "quran+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "quran",
+      "target": "quran+edda",
+      "added": "edda"
+    },
+    {
+      "source": "quran",
+      "target": "quran+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran",
+      "target": "quran+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka",
+      "target": "bible+tripitaka",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka",
+      "target": "quran+tripitaka",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka",
+      "target": "tripitaka+gita",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka",
+      "target": "tripitaka+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka",
+      "target": "tripitaka+edda",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka",
+      "target": "tripitaka+popol",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka",
+      "target": "tripitaka+tao",
+      "added": "tao"
+    },
+    {
+      "source": "gita",
+      "target": "bible+gita",
+      "added": "bible"
+    },
+    {
+      "source": "gita",
+      "target": "quran+gita",
+      "added": "quran"
+    },
+    {
+      "source": "gita",
+      "target": "tripitaka+gita",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita",
+      "target": "gita+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "gita",
+      "target": "gita+edda",
+      "added": "edda"
+    },
+    {
+      "source": "gita",
+      "target": "gita+popol",
+      "added": "popol"
+    },
+    {
+      "source": "gita",
+      "target": "gita+tao",
+      "added": "tao"
+    },
+    {
+      "source": "avesta",
+      "target": "bible+avesta",
+      "added": "bible"
+    },
+    {
+      "source": "avesta",
+      "target": "quran+avesta",
+      "added": "quran"
+    },
+    {
+      "source": "avesta",
+      "target": "tripitaka+avesta",
+      "added": "tripitaka"
+    },
+    {
+      "source": "avesta",
+      "target": "gita+avesta",
+      "added": "gita"
+    },
+    {
+      "source": "avesta",
+      "target": "avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "avesta",
+      "target": "avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "avesta",
+      "target": "avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "edda",
+      "target": "bible+edda",
+      "added": "bible"
+    },
+    {
+      "source": "edda",
+      "target": "quran+edda",
+      "added": "quran"
+    },
+    {
+      "source": "edda",
+      "target": "tripitaka+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "edda",
+      "target": "gita+edda",
+      "added": "gita"
+    },
+    {
+      "source": "edda",
+      "target": "avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "edda",
+      "target": "edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "edda",
+      "target": "edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "popol",
+      "target": "bible+popol",
+      "added": "bible"
+    },
+    {
+      "source": "popol",
+      "target": "quran+popol",
+      "added": "quran"
+    },
+    {
+      "source": "popol",
+      "target": "tripitaka+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "popol",
+      "target": "gita+popol",
+      "added": "gita"
+    },
+    {
+      "source": "popol",
+      "target": "avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "popol",
+      "target": "edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "popol",
+      "target": "popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tao",
+      "target": "bible+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tao",
+      "target": "quran+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tao",
+      "target": "tripitaka+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "tao",
+      "target": "gita+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tao",
+      "target": "avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tao",
+      "target": "edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tao",
+      "target": "popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran",
+      "target": "bible+quran+tripitaka",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran",
+      "target": "bible+quran+gita",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran",
+      "target": "bible+quran+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran",
+      "target": "bible+quran+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran",
+      "target": "bible+quran+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran",
+      "target": "bible+quran+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka",
+      "target": "bible+quran+tripitaka",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka",
+      "target": "bible+tripitaka+gita",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka",
+      "target": "bible+tripitaka+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka",
+      "target": "bible+tripitaka+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka",
+      "target": "bible+tripitaka+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka",
+      "target": "bible+tripitaka+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+gita",
+      "target": "bible+quran+gita",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita",
+      "target": "bible+tripitaka+gita",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita",
+      "target": "bible+gita+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+gita",
+      "target": "bible+gita+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+gita",
+      "target": "bible+gita+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+gita",
+      "target": "bible+gita+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+avesta",
+      "target": "bible+quran+avesta",
+      "added": "quran"
+    },
+    {
+      "source": "bible+avesta",
+      "target": "bible+tripitaka+avesta",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+avesta",
+      "target": "bible+gita+avesta",
+      "added": "gita"
+    },
+    {
+      "source": "bible+avesta",
+      "target": "bible+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+avesta",
+      "target": "bible+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+avesta",
+      "target": "bible+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+edda",
+      "target": "bible+quran+edda",
+      "added": "quran"
+    },
+    {
+      "source": "bible+edda",
+      "target": "bible+tripitaka+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+edda",
+      "target": "bible+gita+edda",
+      "added": "gita"
+    },
+    {
+      "source": "bible+edda",
+      "target": "bible+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+edda",
+      "target": "bible+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+edda",
+      "target": "bible+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+popol",
+      "target": "bible+quran+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+popol",
+      "target": "bible+tripitaka+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+popol",
+      "target": "bible+gita+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+popol",
+      "target": "bible+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+popol",
+      "target": "bible+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+popol",
+      "target": "bible+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tao",
+      "target": "bible+quran+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tao",
+      "target": "bible+tripitaka+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+tao",
+      "target": "bible+gita+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tao",
+      "target": "bible+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tao",
+      "target": "bible+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tao",
+      "target": "bible+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka",
+      "target": "bible+quran+tripitaka",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka",
+      "target": "quran+tripitaka+gita",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka",
+      "target": "quran+tripitaka+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka",
+      "target": "quran+tripitaka+edda",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka",
+      "target": "quran+tripitaka+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka",
+      "target": "quran+tripitaka+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+gita",
+      "target": "bible+quran+gita",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita",
+      "target": "quran+tripitaka+gita",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita",
+      "target": "quran+gita+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+gita",
+      "target": "quran+gita+edda",
+      "added": "edda"
+    },
+    {
+      "source": "quran+gita",
+      "target": "quran+gita+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+gita",
+      "target": "quran+gita+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+avesta",
+      "target": "bible+quran+avesta",
+      "added": "bible"
+    },
+    {
+      "source": "quran+avesta",
+      "target": "quran+tripitaka+avesta",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+avesta",
+      "target": "quran+gita+avesta",
+      "added": "gita"
+    },
+    {
+      "source": "quran+avesta",
+      "target": "quran+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "quran+avesta",
+      "target": "quran+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+avesta",
+      "target": "quran+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+edda",
+      "target": "bible+quran+edda",
+      "added": "bible"
+    },
+    {
+      "source": "quran+edda",
+      "target": "quran+tripitaka+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+edda",
+      "target": "quran+gita+edda",
+      "added": "gita"
+    },
+    {
+      "source": "quran+edda",
+      "target": "quran+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+edda",
+      "target": "quran+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+edda",
+      "target": "quran+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+popol",
+      "target": "bible+quran+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+popol",
+      "target": "quran+tripitaka+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+popol",
+      "target": "quran+gita+popol",
+      "added": "gita"
+    },
+    {
+      "source": "quran+popol",
+      "target": "quran+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+popol",
+      "target": "quran+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "quran+popol",
+      "target": "quran+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tao",
+      "target": "bible+quran+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tao",
+      "target": "quran+tripitaka+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+tao",
+      "target": "quran+gita+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tao",
+      "target": "quran+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tao",
+      "target": "quran+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tao",
+      "target": "quran+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+gita",
+      "target": "bible+tripitaka+gita",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita",
+      "target": "quran+tripitaka+gita",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita",
+      "target": "tripitaka+gita+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+gita",
+      "target": "tripitaka+gita+edda",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+gita",
+      "target": "tripitaka+gita+popol",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+gita",
+      "target": "tripitaka+gita+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+avesta",
+      "target": "bible+tripitaka+avesta",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+avesta",
+      "target": "quran+tripitaka+avesta",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+avesta",
+      "target": "tripitaka+gita+avesta",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+avesta",
+      "target": "tripitaka+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+avesta",
+      "target": "tripitaka+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+avesta",
+      "target": "tripitaka+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+edda",
+      "target": "bible+tripitaka+edda",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+edda",
+      "target": "quran+tripitaka+edda",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+edda",
+      "target": "tripitaka+gita+edda",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+edda",
+      "target": "tripitaka+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+edda",
+      "target": "tripitaka+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+edda",
+      "target": "tripitaka+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+popol",
+      "target": "bible+tripitaka+popol",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+popol",
+      "target": "quran+tripitaka+popol",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+popol",
+      "target": "tripitaka+gita+popol",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+popol",
+      "target": "tripitaka+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+popol",
+      "target": "tripitaka+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+popol",
+      "target": "tripitaka+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+tao",
+      "target": "bible+tripitaka+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+tao",
+      "target": "quran+tripitaka+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+tao",
+      "target": "tripitaka+gita+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+tao",
+      "target": "tripitaka+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+tao",
+      "target": "tripitaka+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+tao",
+      "target": "tripitaka+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "gita+avesta",
+      "target": "bible+gita+avesta",
+      "added": "bible"
+    },
+    {
+      "source": "gita+avesta",
+      "target": "quran+gita+avesta",
+      "added": "quran"
+    },
+    {
+      "source": "gita+avesta",
+      "target": "tripitaka+gita+avesta",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+avesta",
+      "target": "gita+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "gita+avesta",
+      "target": "gita+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "gita+avesta",
+      "target": "gita+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "gita+edda",
+      "target": "bible+gita+edda",
+      "added": "bible"
+    },
+    {
+      "source": "gita+edda",
+      "target": "quran+gita+edda",
+      "added": "quran"
+    },
+    {
+      "source": "gita+edda",
+      "target": "tripitaka+gita+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+edda",
+      "target": "gita+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "gita+edda",
+      "target": "gita+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "gita+edda",
+      "target": "gita+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "gita+popol",
+      "target": "bible+gita+popol",
+      "added": "bible"
+    },
+    {
+      "source": "gita+popol",
+      "target": "quran+gita+popol",
+      "added": "quran"
+    },
+    {
+      "source": "gita+popol",
+      "target": "tripitaka+gita+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+popol",
+      "target": "gita+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "gita+popol",
+      "target": "gita+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "gita+popol",
+      "target": "gita+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "gita+tao",
+      "target": "bible+gita+tao",
+      "added": "bible"
+    },
+    {
+      "source": "gita+tao",
+      "target": "quran+gita+tao",
+      "added": "quran"
+    },
+    {
+      "source": "gita+tao",
+      "target": "tripitaka+gita+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+tao",
+      "target": "gita+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "gita+tao",
+      "target": "gita+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "gita+tao",
+      "target": "gita+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "avesta+edda",
+      "target": "bible+avesta+edda",
+      "added": "bible"
+    },
+    {
+      "source": "avesta+edda",
+      "target": "quran+avesta+edda",
+      "added": "quran"
+    },
+    {
+      "source": "avesta+edda",
+      "target": "tripitaka+avesta+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "avesta+edda",
+      "target": "gita+avesta+edda",
+      "added": "gita"
+    },
+    {
+      "source": "avesta+edda",
+      "target": "avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "avesta+edda",
+      "target": "avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "avesta+popol",
+      "target": "bible+avesta+popol",
+      "added": "bible"
+    },
+    {
+      "source": "avesta+popol",
+      "target": "quran+avesta+popol",
+      "added": "quran"
+    },
+    {
+      "source": "avesta+popol",
+      "target": "tripitaka+avesta+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "avesta+popol",
+      "target": "gita+avesta+popol",
+      "added": "gita"
+    },
+    {
+      "source": "avesta+popol",
+      "target": "avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "avesta+popol",
+      "target": "avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "avesta+tao",
+      "target": "bible+avesta+tao",
+      "added": "bible"
+    },
+    {
+      "source": "avesta+tao",
+      "target": "quran+avesta+tao",
+      "added": "quran"
+    },
+    {
+      "source": "avesta+tao",
+      "target": "tripitaka+avesta+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "avesta+tao",
+      "target": "gita+avesta+tao",
+      "added": "gita"
+    },
+    {
+      "source": "avesta+tao",
+      "target": "avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "avesta+tao",
+      "target": "avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "edda+popol",
+      "target": "bible+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "edda+popol",
+      "target": "quran+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "edda+popol",
+      "target": "tripitaka+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "edda+popol",
+      "target": "gita+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "edda+popol",
+      "target": "avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "edda+popol",
+      "target": "edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "edda+tao",
+      "target": "bible+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "edda+tao",
+      "target": "quran+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "edda+tao",
+      "target": "tripitaka+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "edda+tao",
+      "target": "gita+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "edda+tao",
+      "target": "avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "edda+tao",
+      "target": "edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "popol+tao",
+      "target": "bible+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "popol+tao",
+      "target": "quran+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "popol+tao",
+      "target": "tripitaka+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "popol+tao",
+      "target": "gita+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "popol+tao",
+      "target": "avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "popol+tao",
+      "target": "edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka",
+      "target": "bible+quran+tripitaka+gita",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka",
+      "target": "bible+quran+tripitaka+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka",
+      "target": "bible+quran+tripitaka+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka",
+      "target": "bible+quran+tripitaka+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka",
+      "target": "bible+quran+tripitaka+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+gita",
+      "target": "bible+quran+tripitaka+gita",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita",
+      "target": "bible+quran+gita+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+gita",
+      "target": "bible+quran+gita+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+gita",
+      "target": "bible+quran+gita+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+gita",
+      "target": "bible+quran+gita+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+avesta",
+      "target": "bible+quran+tripitaka+avesta",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+avesta",
+      "target": "bible+quran+gita+avesta",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+avesta",
+      "target": "bible+quran+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+avesta",
+      "target": "bible+quran+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+avesta",
+      "target": "bible+quran+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+edda",
+      "target": "bible+quran+tripitaka+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+edda",
+      "target": "bible+quran+gita+edda",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+edda",
+      "target": "bible+quran+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+edda",
+      "target": "bible+quran+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+edda",
+      "target": "bible+quran+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+popol",
+      "target": "bible+quran+tripitaka+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+popol",
+      "target": "bible+quran+gita+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+popol",
+      "target": "bible+quran+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+popol",
+      "target": "bible+quran+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+popol",
+      "target": "bible+quran+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tao",
+      "target": "bible+quran+tripitaka+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+tao",
+      "target": "bible+quran+gita+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tao",
+      "target": "bible+quran+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tao",
+      "target": "bible+quran+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tao",
+      "target": "bible+quran+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+gita",
+      "target": "bible+quran+tripitaka+gita",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita",
+      "target": "bible+tripitaka+gita+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+gita",
+      "target": "bible+tripitaka+gita+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+gita",
+      "target": "bible+tripitaka+gita+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+gita",
+      "target": "bible+tripitaka+gita+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+avesta",
+      "target": "bible+quran+tripitaka+avesta",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+avesta",
+      "target": "bible+tripitaka+gita+avesta",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+avesta",
+      "target": "bible+tripitaka+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+avesta",
+      "target": "bible+tripitaka+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+avesta",
+      "target": "bible+tripitaka+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+edda",
+      "target": "bible+quran+tripitaka+edda",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+edda",
+      "target": "bible+tripitaka+gita+edda",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+edda",
+      "target": "bible+tripitaka+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+edda",
+      "target": "bible+tripitaka+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+edda",
+      "target": "bible+tripitaka+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+popol",
+      "target": "bible+quran+tripitaka+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+popol",
+      "target": "bible+tripitaka+gita+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+popol",
+      "target": "bible+tripitaka+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+popol",
+      "target": "bible+tripitaka+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+popol",
+      "target": "bible+tripitaka+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+tao",
+      "target": "bible+quran+tripitaka+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+tao",
+      "target": "bible+tripitaka+gita+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+tao",
+      "target": "bible+tripitaka+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+tao",
+      "target": "bible+tripitaka+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+tao",
+      "target": "bible+tripitaka+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+gita+avesta",
+      "target": "bible+quran+gita+avesta",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+avesta",
+      "target": "bible+tripitaka+gita+avesta",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+avesta",
+      "target": "bible+gita+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+gita+avesta",
+      "target": "bible+gita+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+gita+avesta",
+      "target": "bible+gita+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+gita+edda",
+      "target": "bible+quran+gita+edda",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+edda",
+      "target": "bible+tripitaka+gita+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+edda",
+      "target": "bible+gita+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+gita+edda",
+      "target": "bible+gita+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+gita+edda",
+      "target": "bible+gita+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+gita+popol",
+      "target": "bible+quran+gita+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+popol",
+      "target": "bible+tripitaka+gita+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+popol",
+      "target": "bible+gita+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+gita+popol",
+      "target": "bible+gita+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+gita+popol",
+      "target": "bible+gita+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+gita+tao",
+      "target": "bible+quran+gita+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+tao",
+      "target": "bible+tripitaka+gita+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+tao",
+      "target": "bible+gita+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+gita+tao",
+      "target": "bible+gita+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+gita+tao",
+      "target": "bible+gita+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+avesta+edda",
+      "target": "bible+quran+avesta+edda",
+      "added": "quran"
+    },
+    {
+      "source": "bible+avesta+edda",
+      "target": "bible+tripitaka+avesta+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+avesta+edda",
+      "target": "bible+gita+avesta+edda",
+      "added": "gita"
+    },
+    {
+      "source": "bible+avesta+edda",
+      "target": "bible+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+avesta+edda",
+      "target": "bible+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+avesta+popol",
+      "target": "bible+quran+avesta+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+avesta+popol",
+      "target": "bible+tripitaka+avesta+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+avesta+popol",
+      "target": "bible+gita+avesta+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+avesta+popol",
+      "target": "bible+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+avesta+popol",
+      "target": "bible+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+avesta+tao",
+      "target": "bible+quran+avesta+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+avesta+tao",
+      "target": "bible+tripitaka+avesta+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+avesta+tao",
+      "target": "bible+gita+avesta+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+avesta+tao",
+      "target": "bible+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+avesta+tao",
+      "target": "bible+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+edda+popol",
+      "target": "bible+quran+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+edda+popol",
+      "target": "bible+tripitaka+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+edda+popol",
+      "target": "bible+gita+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+edda+popol",
+      "target": "bible+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+edda+popol",
+      "target": "bible+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+edda+tao",
+      "target": "bible+quran+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+edda+tao",
+      "target": "bible+tripitaka+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+edda+tao",
+      "target": "bible+gita+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+edda+tao",
+      "target": "bible+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+edda+tao",
+      "target": "bible+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+popol+tao",
+      "target": "bible+quran+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+popol+tao",
+      "target": "bible+tripitaka+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+popol+tao",
+      "target": "bible+gita+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+popol+tao",
+      "target": "bible+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+popol+tao",
+      "target": "bible+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+gita",
+      "target": "bible+quran+tripitaka+gita",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita",
+      "target": "quran+tripitaka+gita+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+gita",
+      "target": "quran+tripitaka+gita+edda",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+gita",
+      "target": "quran+tripitaka+gita+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+gita",
+      "target": "quran+tripitaka+gita+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+avesta",
+      "target": "bible+quran+tripitaka+avesta",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+avesta",
+      "target": "quran+tripitaka+gita+avesta",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+avesta",
+      "target": "quran+tripitaka+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+avesta",
+      "target": "quran+tripitaka+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+avesta",
+      "target": "quran+tripitaka+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+edda",
+      "target": "bible+quran+tripitaka+edda",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+edda",
+      "target": "quran+tripitaka+gita+edda",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+edda",
+      "target": "quran+tripitaka+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+edda",
+      "target": "quran+tripitaka+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+edda",
+      "target": "quran+tripitaka+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+popol",
+      "target": "bible+quran+tripitaka+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+popol",
+      "target": "quran+tripitaka+gita+popol",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+popol",
+      "target": "quran+tripitaka+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+popol",
+      "target": "quran+tripitaka+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+popol",
+      "target": "quran+tripitaka+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+tao",
+      "target": "bible+quran+tripitaka+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+tao",
+      "target": "quran+tripitaka+gita+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+tao",
+      "target": "quran+tripitaka+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+tao",
+      "target": "quran+tripitaka+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+tao",
+      "target": "quran+tripitaka+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+gita+avesta",
+      "target": "bible+quran+gita+avesta",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+avesta",
+      "target": "quran+tripitaka+gita+avesta",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+avesta",
+      "target": "quran+gita+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "quran+gita+avesta",
+      "target": "quran+gita+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+gita+avesta",
+      "target": "quran+gita+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+gita+edda",
+      "target": "bible+quran+gita+edda",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+edda",
+      "target": "quran+tripitaka+gita+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+edda",
+      "target": "quran+gita+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+gita+edda",
+      "target": "quran+gita+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+gita+edda",
+      "target": "quran+gita+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+gita+popol",
+      "target": "bible+quran+gita+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+popol",
+      "target": "quran+tripitaka+gita+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+popol",
+      "target": "quran+gita+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+gita+popol",
+      "target": "quran+gita+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "quran+gita+popol",
+      "target": "quran+gita+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+gita+tao",
+      "target": "bible+quran+gita+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+tao",
+      "target": "quran+tripitaka+gita+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+tao",
+      "target": "quran+gita+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+gita+tao",
+      "target": "quran+gita+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+gita+tao",
+      "target": "quran+gita+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+avesta+edda",
+      "target": "bible+quran+avesta+edda",
+      "added": "bible"
+    },
+    {
+      "source": "quran+avesta+edda",
+      "target": "quran+tripitaka+avesta+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+avesta+edda",
+      "target": "quran+gita+avesta+edda",
+      "added": "gita"
+    },
+    {
+      "source": "quran+avesta+edda",
+      "target": "quran+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+avesta+edda",
+      "target": "quran+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+avesta+popol",
+      "target": "bible+quran+avesta+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+avesta+popol",
+      "target": "quran+tripitaka+avesta+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+avesta+popol",
+      "target": "quran+gita+avesta+popol",
+      "added": "gita"
+    },
+    {
+      "source": "quran+avesta+popol",
+      "target": "quran+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "quran+avesta+popol",
+      "target": "quran+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+avesta+tao",
+      "target": "bible+quran+avesta+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+avesta+tao",
+      "target": "quran+tripitaka+avesta+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+avesta+tao",
+      "target": "quran+gita+avesta+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+avesta+tao",
+      "target": "quran+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+avesta+tao",
+      "target": "quran+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+edda+popol",
+      "target": "bible+quran+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+edda+popol",
+      "target": "quran+tripitaka+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+edda+popol",
+      "target": "quran+gita+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "quran+edda+popol",
+      "target": "quran+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+edda+popol",
+      "target": "quran+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+edda+tao",
+      "target": "bible+quran+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+edda+tao",
+      "target": "quran+tripitaka+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+edda+tao",
+      "target": "quran+gita+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+edda+tao",
+      "target": "quran+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+edda+tao",
+      "target": "quran+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+popol+tao",
+      "target": "bible+quran+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+popol+tao",
+      "target": "quran+tripitaka+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+popol+tao",
+      "target": "quran+gita+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+popol+tao",
+      "target": "quran+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+popol+tao",
+      "target": "quran+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+gita+avesta",
+      "target": "bible+tripitaka+gita+avesta",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+avesta",
+      "target": "quran+tripitaka+gita+avesta",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+avesta",
+      "target": "tripitaka+gita+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+gita+avesta",
+      "target": "tripitaka+gita+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+gita+avesta",
+      "target": "tripitaka+gita+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+gita+edda",
+      "target": "bible+tripitaka+gita+edda",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+edda",
+      "target": "quran+tripitaka+gita+edda",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+edda",
+      "target": "tripitaka+gita+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+gita+edda",
+      "target": "tripitaka+gita+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+gita+edda",
+      "target": "tripitaka+gita+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+gita+popol",
+      "target": "bible+tripitaka+gita+popol",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+popol",
+      "target": "quran+tripitaka+gita+popol",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+popol",
+      "target": "tripitaka+gita+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+gita+popol",
+      "target": "tripitaka+gita+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+gita+popol",
+      "target": "tripitaka+gita+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+gita+tao",
+      "target": "bible+tripitaka+gita+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+tao",
+      "target": "quran+tripitaka+gita+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+tao",
+      "target": "tripitaka+gita+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+gita+tao",
+      "target": "tripitaka+gita+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+gita+tao",
+      "target": "tripitaka+gita+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+avesta+edda",
+      "target": "bible+tripitaka+avesta+edda",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+avesta+edda",
+      "target": "quran+tripitaka+avesta+edda",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+avesta+edda",
+      "target": "tripitaka+gita+avesta+edda",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+avesta+edda",
+      "target": "tripitaka+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+avesta+edda",
+      "target": "tripitaka+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+avesta+popol",
+      "target": "bible+tripitaka+avesta+popol",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+avesta+popol",
+      "target": "quran+tripitaka+avesta+popol",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+avesta+popol",
+      "target": "tripitaka+gita+avesta+popol",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+avesta+popol",
+      "target": "tripitaka+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+avesta+popol",
+      "target": "tripitaka+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+avesta+tao",
+      "target": "bible+tripitaka+avesta+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+avesta+tao",
+      "target": "quran+tripitaka+avesta+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+avesta+tao",
+      "target": "tripitaka+gita+avesta+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+avesta+tao",
+      "target": "tripitaka+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+avesta+tao",
+      "target": "tripitaka+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+edda+popol",
+      "target": "bible+tripitaka+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+edda+popol",
+      "target": "quran+tripitaka+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+edda+popol",
+      "target": "tripitaka+gita+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+edda+popol",
+      "target": "tripitaka+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+edda+popol",
+      "target": "tripitaka+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+edda+tao",
+      "target": "bible+tripitaka+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+edda+tao",
+      "target": "quran+tripitaka+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+edda+tao",
+      "target": "tripitaka+gita+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+edda+tao",
+      "target": "tripitaka+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+edda+tao",
+      "target": "tripitaka+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+popol+tao",
+      "target": "bible+tripitaka+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+popol+tao",
+      "target": "quran+tripitaka+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+popol+tao",
+      "target": "tripitaka+gita+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+popol+tao",
+      "target": "tripitaka+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+popol+tao",
+      "target": "tripitaka+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "gita+avesta+edda",
+      "target": "bible+gita+avesta+edda",
+      "added": "bible"
+    },
+    {
+      "source": "gita+avesta+edda",
+      "target": "quran+gita+avesta+edda",
+      "added": "quran"
+    },
+    {
+      "source": "gita+avesta+edda",
+      "target": "tripitaka+gita+avesta+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+avesta+edda",
+      "target": "gita+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "gita+avesta+edda",
+      "target": "gita+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "gita+avesta+popol",
+      "target": "bible+gita+avesta+popol",
+      "added": "bible"
+    },
+    {
+      "source": "gita+avesta+popol",
+      "target": "quran+gita+avesta+popol",
+      "added": "quran"
+    },
+    {
+      "source": "gita+avesta+popol",
+      "target": "tripitaka+gita+avesta+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+avesta+popol",
+      "target": "gita+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "gita+avesta+popol",
+      "target": "gita+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "gita+avesta+tao",
+      "target": "bible+gita+avesta+tao",
+      "added": "bible"
+    },
+    {
+      "source": "gita+avesta+tao",
+      "target": "quran+gita+avesta+tao",
+      "added": "quran"
+    },
+    {
+      "source": "gita+avesta+tao",
+      "target": "tripitaka+gita+avesta+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+avesta+tao",
+      "target": "gita+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "gita+avesta+tao",
+      "target": "gita+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "gita+edda+popol",
+      "target": "bible+gita+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "gita+edda+popol",
+      "target": "quran+gita+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "gita+edda+popol",
+      "target": "tripitaka+gita+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+edda+popol",
+      "target": "gita+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "gita+edda+popol",
+      "target": "gita+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "gita+edda+tao",
+      "target": "bible+gita+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "gita+edda+tao",
+      "target": "quran+gita+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "gita+edda+tao",
+      "target": "tripitaka+gita+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+edda+tao",
+      "target": "gita+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "gita+edda+tao",
+      "target": "gita+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "gita+popol+tao",
+      "target": "bible+gita+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "gita+popol+tao",
+      "target": "quran+gita+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "gita+popol+tao",
+      "target": "tripitaka+gita+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+popol+tao",
+      "target": "gita+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "gita+popol+tao",
+      "target": "gita+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "avesta+edda+popol",
+      "target": "bible+avesta+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "avesta+edda+popol",
+      "target": "quran+avesta+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "avesta+edda+popol",
+      "target": "tripitaka+avesta+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "avesta+edda+popol",
+      "target": "gita+avesta+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "avesta+edda+popol",
+      "target": "avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "avesta+edda+tao",
+      "target": "bible+avesta+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "avesta+edda+tao",
+      "target": "quran+avesta+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "avesta+edda+tao",
+      "target": "tripitaka+avesta+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "avesta+edda+tao",
+      "target": "gita+avesta+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "avesta+edda+tao",
+      "target": "avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "avesta+popol+tao",
+      "target": "bible+avesta+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "avesta+popol+tao",
+      "target": "quran+avesta+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "avesta+popol+tao",
+      "target": "tripitaka+avesta+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "avesta+popol+tao",
+      "target": "gita+avesta+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "avesta+popol+tao",
+      "target": "avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "edda+popol+tao",
+      "target": "bible+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "edda+popol+tao",
+      "target": "quran+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "edda+popol+tao",
+      "target": "tripitaka+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "edda+popol+tao",
+      "target": "gita+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "edda+popol+tao",
+      "target": "avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita",
+      "target": "bible+quran+tripitaka+gita+avesta",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita",
+      "target": "bible+quran+tripitaka+gita+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita",
+      "target": "bible+quran+tripitaka+gita+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita",
+      "target": "bible+quran+tripitaka+gita+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta",
+      "target": "bible+quran+tripitaka+gita+avesta",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta",
+      "target": "bible+quran+tripitaka+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta",
+      "target": "bible+quran+tripitaka+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta",
+      "target": "bible+quran+tripitaka+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda",
+      "target": "bible+quran+tripitaka+gita+edda",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda",
+      "target": "bible+quran+tripitaka+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda",
+      "target": "bible+quran+tripitaka+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda",
+      "target": "bible+quran+tripitaka+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+popol",
+      "target": "bible+quran+tripitaka+gita+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+popol",
+      "target": "bible+quran+tripitaka+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+popol",
+      "target": "bible+quran+tripitaka+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+popol",
+      "target": "bible+quran+tripitaka+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+tao",
+      "target": "bible+quran+tripitaka+gita+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+tao",
+      "target": "bible+quran+tripitaka+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+tao",
+      "target": "bible+quran+tripitaka+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+tao",
+      "target": "bible+quran+tripitaka+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+gita+avesta",
+      "target": "bible+quran+tripitaka+gita+avesta",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+avesta",
+      "target": "bible+quran+gita+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+gita+avesta",
+      "target": "bible+quran+gita+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+gita+avesta",
+      "target": "bible+quran+gita+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+gita+edda",
+      "target": "bible+quran+tripitaka+gita+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+edda",
+      "target": "bible+quran+gita+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+gita+edda",
+      "target": "bible+quran+gita+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+gita+edda",
+      "target": "bible+quran+gita+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+gita+popol",
+      "target": "bible+quran+tripitaka+gita+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+popol",
+      "target": "bible+quran+gita+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+gita+popol",
+      "target": "bible+quran+gita+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+gita+popol",
+      "target": "bible+quran+gita+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+gita+tao",
+      "target": "bible+quran+tripitaka+gita+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+tao",
+      "target": "bible+quran+gita+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+gita+tao",
+      "target": "bible+quran+gita+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+gita+tao",
+      "target": "bible+quran+gita+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+avesta+edda",
+      "target": "bible+quran+tripitaka+avesta+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+avesta+edda",
+      "target": "bible+quran+gita+avesta+edda",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+avesta+edda",
+      "target": "bible+quran+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+avesta+edda",
+      "target": "bible+quran+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+avesta+popol",
+      "target": "bible+quran+tripitaka+avesta+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+avesta+popol",
+      "target": "bible+quran+gita+avesta+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+avesta+popol",
+      "target": "bible+quran+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+avesta+popol",
+      "target": "bible+quran+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+avesta+tao",
+      "target": "bible+quran+tripitaka+avesta+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+avesta+tao",
+      "target": "bible+quran+gita+avesta+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+avesta+tao",
+      "target": "bible+quran+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+avesta+tao",
+      "target": "bible+quran+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+edda+popol",
+      "target": "bible+quran+tripitaka+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+edda+popol",
+      "target": "bible+quran+gita+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+edda+popol",
+      "target": "bible+quran+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+edda+popol",
+      "target": "bible+quran+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+edda+tao",
+      "target": "bible+quran+tripitaka+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+edda+tao",
+      "target": "bible+quran+gita+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+edda+tao",
+      "target": "bible+quran+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+edda+tao",
+      "target": "bible+quran+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+popol+tao",
+      "target": "bible+quran+tripitaka+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+popol+tao",
+      "target": "bible+quran+gita+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+popol+tao",
+      "target": "bible+quran+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+popol+tao",
+      "target": "bible+quran+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta",
+      "target": "bible+quran+tripitaka+gita+avesta",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta",
+      "target": "bible+tripitaka+gita+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta",
+      "target": "bible+tripitaka+gita+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta",
+      "target": "bible+tripitaka+gita+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda",
+      "target": "bible+quran+tripitaka+gita+edda",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda",
+      "target": "bible+tripitaka+gita+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda",
+      "target": "bible+tripitaka+gita+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda",
+      "target": "bible+tripitaka+gita+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+gita+popol",
+      "target": "bible+quran+tripitaka+gita+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+popol",
+      "target": "bible+tripitaka+gita+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+gita+popol",
+      "target": "bible+tripitaka+gita+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+gita+popol",
+      "target": "bible+tripitaka+gita+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+gita+tao",
+      "target": "bible+quran+tripitaka+gita+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+tao",
+      "target": "bible+tripitaka+gita+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+gita+tao",
+      "target": "bible+tripitaka+gita+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+gita+tao",
+      "target": "bible+tripitaka+gita+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda",
+      "target": "bible+quran+tripitaka+avesta+edda",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda",
+      "target": "bible+tripitaka+gita+avesta+edda",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda",
+      "target": "bible+tripitaka+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda",
+      "target": "bible+tripitaka+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+avesta+popol",
+      "target": "bible+quran+tripitaka+avesta+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+avesta+popol",
+      "target": "bible+tripitaka+gita+avesta+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+avesta+popol",
+      "target": "bible+tripitaka+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+avesta+popol",
+      "target": "bible+tripitaka+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+avesta+tao",
+      "target": "bible+quran+tripitaka+avesta+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+avesta+tao",
+      "target": "bible+tripitaka+gita+avesta+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+avesta+tao",
+      "target": "bible+tripitaka+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+avesta+tao",
+      "target": "bible+tripitaka+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+edda+popol",
+      "target": "bible+quran+tripitaka+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+edda+popol",
+      "target": "bible+tripitaka+gita+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+edda+popol",
+      "target": "bible+tripitaka+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+edda+popol",
+      "target": "bible+tripitaka+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+edda+tao",
+      "target": "bible+quran+tripitaka+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+edda+tao",
+      "target": "bible+tripitaka+gita+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+edda+tao",
+      "target": "bible+tripitaka+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+edda+tao",
+      "target": "bible+tripitaka+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+popol+tao",
+      "target": "bible+quran+tripitaka+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+popol+tao",
+      "target": "bible+tripitaka+gita+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+popol+tao",
+      "target": "bible+tripitaka+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+popol+tao",
+      "target": "bible+tripitaka+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+gita+avesta+edda",
+      "target": "bible+quran+gita+avesta+edda",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+avesta+edda",
+      "target": "bible+tripitaka+gita+avesta+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+avesta+edda",
+      "target": "bible+gita+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+gita+avesta+edda",
+      "target": "bible+gita+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+gita+avesta+popol",
+      "target": "bible+quran+gita+avesta+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+avesta+popol",
+      "target": "bible+tripitaka+gita+avesta+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+avesta+popol",
+      "target": "bible+gita+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+gita+avesta+popol",
+      "target": "bible+gita+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+gita+avesta+tao",
+      "target": "bible+quran+gita+avesta+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+avesta+tao",
+      "target": "bible+tripitaka+gita+avesta+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+avesta+tao",
+      "target": "bible+gita+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+gita+avesta+tao",
+      "target": "bible+gita+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+gita+edda+popol",
+      "target": "bible+quran+gita+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+edda+popol",
+      "target": "bible+tripitaka+gita+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+edda+popol",
+      "target": "bible+gita+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+gita+edda+popol",
+      "target": "bible+gita+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+gita+edda+tao",
+      "target": "bible+quran+gita+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+edda+tao",
+      "target": "bible+tripitaka+gita+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+edda+tao",
+      "target": "bible+gita+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+gita+edda+tao",
+      "target": "bible+gita+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+gita+popol+tao",
+      "target": "bible+quran+gita+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+popol+tao",
+      "target": "bible+tripitaka+gita+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+popol+tao",
+      "target": "bible+gita+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+gita+popol+tao",
+      "target": "bible+gita+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+avesta+edda+popol",
+      "target": "bible+quran+avesta+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+avesta+edda+popol",
+      "target": "bible+tripitaka+avesta+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+avesta+edda+popol",
+      "target": "bible+gita+avesta+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+avesta+edda+popol",
+      "target": "bible+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+avesta+edda+tao",
+      "target": "bible+quran+avesta+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+avesta+edda+tao",
+      "target": "bible+tripitaka+avesta+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+avesta+edda+tao",
+      "target": "bible+gita+avesta+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+avesta+edda+tao",
+      "target": "bible+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+avesta+popol+tao",
+      "target": "bible+quran+avesta+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+avesta+popol+tao",
+      "target": "bible+tripitaka+avesta+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+avesta+popol+tao",
+      "target": "bible+gita+avesta+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+avesta+popol+tao",
+      "target": "bible+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+edda+popol+tao",
+      "target": "bible+quran+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+edda+popol+tao",
+      "target": "bible+tripitaka+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+edda+popol+tao",
+      "target": "bible+gita+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+edda+popol+tao",
+      "target": "bible+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta",
+      "target": "bible+quran+tripitaka+gita+avesta",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta",
+      "target": "quran+tripitaka+gita+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta",
+      "target": "quran+tripitaka+gita+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta",
+      "target": "quran+tripitaka+gita+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda",
+      "target": "bible+quran+tripitaka+gita+edda",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda",
+      "target": "quran+tripitaka+gita+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda",
+      "target": "quran+tripitaka+gita+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda",
+      "target": "quran+tripitaka+gita+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+gita+popol",
+      "target": "bible+quran+tripitaka+gita+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+popol",
+      "target": "quran+tripitaka+gita+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+gita+popol",
+      "target": "quran+tripitaka+gita+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+gita+popol",
+      "target": "quran+tripitaka+gita+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+gita+tao",
+      "target": "bible+quran+tripitaka+gita+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+tao",
+      "target": "quran+tripitaka+gita+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+gita+tao",
+      "target": "quran+tripitaka+gita+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+gita+tao",
+      "target": "quran+tripitaka+gita+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda",
+      "target": "bible+quran+tripitaka+avesta+edda",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda",
+      "target": "quran+tripitaka+gita+avesta+edda",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda",
+      "target": "quran+tripitaka+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda",
+      "target": "quran+tripitaka+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+avesta+popol",
+      "target": "bible+quran+tripitaka+avesta+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+avesta+popol",
+      "target": "quran+tripitaka+gita+avesta+popol",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+avesta+popol",
+      "target": "quran+tripitaka+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+avesta+popol",
+      "target": "quran+tripitaka+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+avesta+tao",
+      "target": "bible+quran+tripitaka+avesta+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+avesta+tao",
+      "target": "quran+tripitaka+gita+avesta+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+avesta+tao",
+      "target": "quran+tripitaka+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+avesta+tao",
+      "target": "quran+tripitaka+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+edda+popol",
+      "target": "bible+quran+tripitaka+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+edda+popol",
+      "target": "quran+tripitaka+gita+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+edda+popol",
+      "target": "quran+tripitaka+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+edda+popol",
+      "target": "quran+tripitaka+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+edda+tao",
+      "target": "bible+quran+tripitaka+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+edda+tao",
+      "target": "quran+tripitaka+gita+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+edda+tao",
+      "target": "quran+tripitaka+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+edda+tao",
+      "target": "quran+tripitaka+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+popol+tao",
+      "target": "bible+quran+tripitaka+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+popol+tao",
+      "target": "quran+tripitaka+gita+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+popol+tao",
+      "target": "quran+tripitaka+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+popol+tao",
+      "target": "quran+tripitaka+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+gita+avesta+edda",
+      "target": "bible+quran+gita+avesta+edda",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+avesta+edda",
+      "target": "quran+tripitaka+gita+avesta+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+avesta+edda",
+      "target": "quran+gita+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+gita+avesta+edda",
+      "target": "quran+gita+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+gita+avesta+popol",
+      "target": "bible+quran+gita+avesta+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+avesta+popol",
+      "target": "quran+tripitaka+gita+avesta+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+avesta+popol",
+      "target": "quran+gita+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "quran+gita+avesta+popol",
+      "target": "quran+gita+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+gita+avesta+tao",
+      "target": "bible+quran+gita+avesta+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+avesta+tao",
+      "target": "quran+tripitaka+gita+avesta+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+avesta+tao",
+      "target": "quran+gita+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+gita+avesta+tao",
+      "target": "quran+gita+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+gita+edda+popol",
+      "target": "bible+quran+gita+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+edda+popol",
+      "target": "quran+tripitaka+gita+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+edda+popol",
+      "target": "quran+gita+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+gita+edda+popol",
+      "target": "quran+gita+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+gita+edda+tao",
+      "target": "bible+quran+gita+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+edda+tao",
+      "target": "quran+tripitaka+gita+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+edda+tao",
+      "target": "quran+gita+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+gita+edda+tao",
+      "target": "quran+gita+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+gita+popol+tao",
+      "target": "bible+quran+gita+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+popol+tao",
+      "target": "quran+tripitaka+gita+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+popol+tao",
+      "target": "quran+gita+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+gita+popol+tao",
+      "target": "quran+gita+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+avesta+edda+popol",
+      "target": "bible+quran+avesta+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+avesta+edda+popol",
+      "target": "quran+tripitaka+avesta+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+avesta+edda+popol",
+      "target": "quran+gita+avesta+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "quran+avesta+edda+popol",
+      "target": "quran+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+avesta+edda+tao",
+      "target": "bible+quran+avesta+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+avesta+edda+tao",
+      "target": "quran+tripitaka+avesta+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+avesta+edda+tao",
+      "target": "quran+gita+avesta+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+avesta+edda+tao",
+      "target": "quran+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+avesta+popol+tao",
+      "target": "bible+quran+avesta+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+avesta+popol+tao",
+      "target": "quran+tripitaka+avesta+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+avesta+popol+tao",
+      "target": "quran+gita+avesta+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+avesta+popol+tao",
+      "target": "quran+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+edda+popol+tao",
+      "target": "bible+quran+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+edda+popol+tao",
+      "target": "quran+tripitaka+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+edda+popol+tao",
+      "target": "quran+gita+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+edda+popol+tao",
+      "target": "quran+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda",
+      "target": "bible+tripitaka+gita+avesta+edda",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda",
+      "target": "quran+tripitaka+gita+avesta+edda",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda",
+      "target": "tripitaka+gita+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda",
+      "target": "tripitaka+gita+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+gita+avesta+popol",
+      "target": "bible+tripitaka+gita+avesta+popol",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+avesta+popol",
+      "target": "quran+tripitaka+gita+avesta+popol",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+avesta+popol",
+      "target": "tripitaka+gita+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+gita+avesta+popol",
+      "target": "tripitaka+gita+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+gita+avesta+tao",
+      "target": "bible+tripitaka+gita+avesta+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+avesta+tao",
+      "target": "quran+tripitaka+gita+avesta+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+avesta+tao",
+      "target": "tripitaka+gita+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+gita+avesta+tao",
+      "target": "tripitaka+gita+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+gita+edda+popol",
+      "target": "bible+tripitaka+gita+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+edda+popol",
+      "target": "quran+tripitaka+gita+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+edda+popol",
+      "target": "tripitaka+gita+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+gita+edda+popol",
+      "target": "tripitaka+gita+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+gita+edda+tao",
+      "target": "bible+tripitaka+gita+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+edda+tao",
+      "target": "quran+tripitaka+gita+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+edda+tao",
+      "target": "tripitaka+gita+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+gita+edda+tao",
+      "target": "tripitaka+gita+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+gita+popol+tao",
+      "target": "bible+tripitaka+gita+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+popol+tao",
+      "target": "quran+tripitaka+gita+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+popol+tao",
+      "target": "tripitaka+gita+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+gita+popol+tao",
+      "target": "tripitaka+gita+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+avesta+edda+popol",
+      "target": "bible+tripitaka+avesta+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+avesta+edda+popol",
+      "target": "quran+tripitaka+avesta+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+avesta+edda+popol",
+      "target": "tripitaka+gita+avesta+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+avesta+edda+popol",
+      "target": "tripitaka+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+avesta+edda+tao",
+      "target": "bible+tripitaka+avesta+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+avesta+edda+tao",
+      "target": "quran+tripitaka+avesta+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+avesta+edda+tao",
+      "target": "tripitaka+gita+avesta+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+avesta+edda+tao",
+      "target": "tripitaka+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+avesta+popol+tao",
+      "target": "bible+tripitaka+avesta+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+avesta+popol+tao",
+      "target": "quran+tripitaka+avesta+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+avesta+popol+tao",
+      "target": "tripitaka+gita+avesta+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+avesta+popol+tao",
+      "target": "tripitaka+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+edda+popol+tao",
+      "target": "bible+tripitaka+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+edda+popol+tao",
+      "target": "quran+tripitaka+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+edda+popol+tao",
+      "target": "tripitaka+gita+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+edda+popol+tao",
+      "target": "tripitaka+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "gita+avesta+edda+popol",
+      "target": "bible+gita+avesta+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "gita+avesta+edda+popol",
+      "target": "quran+gita+avesta+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "gita+avesta+edda+popol",
+      "target": "tripitaka+gita+avesta+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+avesta+edda+popol",
+      "target": "gita+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "gita+avesta+edda+tao",
+      "target": "bible+gita+avesta+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "gita+avesta+edda+tao",
+      "target": "quran+gita+avesta+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "gita+avesta+edda+tao",
+      "target": "tripitaka+gita+avesta+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+avesta+edda+tao",
+      "target": "gita+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "gita+avesta+popol+tao",
+      "target": "bible+gita+avesta+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "gita+avesta+popol+tao",
+      "target": "quran+gita+avesta+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "gita+avesta+popol+tao",
+      "target": "tripitaka+gita+avesta+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+avesta+popol+tao",
+      "target": "gita+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "gita+edda+popol+tao",
+      "target": "bible+gita+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "gita+edda+popol+tao",
+      "target": "quran+gita+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "gita+edda+popol+tao",
+      "target": "tripitaka+gita+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "gita+edda+popol+tao",
+      "target": "gita+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "avesta+edda+popol+tao",
+      "target": "bible+avesta+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "avesta+edda+popol+tao",
+      "target": "quran+avesta+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "avesta+edda+popol+tao",
+      "target": "tripitaka+avesta+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "avesta+edda+popol+tao",
+      "target": "gita+avesta+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta",
+      "target": "bible+quran+tripitaka+gita+avesta+edda",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta",
+      "target": "bible+quran+tripitaka+gita+avesta+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta",
+      "target": "bible+quran+tripitaka+gita+avesta+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+edda",
+      "target": "bible+quran+tripitaka+gita+avesta+edda",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+edda",
+      "target": "bible+quran+tripitaka+gita+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+edda",
+      "target": "bible+quran+tripitaka+gita+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+popol",
+      "target": "bible+quran+tripitaka+gita+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+popol",
+      "target": "bible+quran+tripitaka+gita+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+tao",
+      "target": "bible+quran+tripitaka+gita+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+tao",
+      "target": "bible+quran+tripitaka+gita+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+edda",
+      "target": "bible+quran+tripitaka+gita+avesta+edda",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+edda",
+      "target": "bible+quran+tripitaka+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+edda",
+      "target": "bible+quran+tripitaka+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+popol",
+      "target": "bible+quran+tripitaka+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+popol",
+      "target": "bible+quran+tripitaka+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+tao",
+      "target": "bible+quran+tripitaka+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda+popol",
+      "target": "bible+quran+tripitaka+gita+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda+popol",
+      "target": "bible+quran+tripitaka+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda+popol",
+      "target": "bible+quran+tripitaka+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda+tao",
+      "target": "bible+quran+tripitaka+gita+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda+tao",
+      "target": "bible+quran+tripitaka+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+popol+tao",
+      "target": "bible+quran+tripitaka+gita+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+popol+tao",
+      "target": "bible+quran+tripitaka+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+gita+avesta+edda",
+      "target": "bible+quran+tripitaka+gita+avesta+edda",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+avesta+edda",
+      "target": "bible+quran+gita+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+gita+avesta+edda",
+      "target": "bible+quran+gita+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+gita+avesta+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+avesta+popol",
+      "target": "bible+quran+gita+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+gita+avesta+popol",
+      "target": "bible+quran+gita+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+gita+avesta+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+avesta+tao",
+      "target": "bible+quran+gita+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+gita+avesta+tao",
+      "target": "bible+quran+gita+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+gita+edda+popol",
+      "target": "bible+quran+tripitaka+gita+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+edda+popol",
+      "target": "bible+quran+gita+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+gita+edda+popol",
+      "target": "bible+quran+gita+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+gita+edda+tao",
+      "target": "bible+quran+tripitaka+gita+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+edda+tao",
+      "target": "bible+quran+gita+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+gita+edda+tao",
+      "target": "bible+quran+gita+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+gita+popol+tao",
+      "target": "bible+quran+tripitaka+gita+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+popol+tao",
+      "target": "bible+quran+gita+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+gita+popol+tao",
+      "target": "bible+quran+gita+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+avesta+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+avesta+edda+popol",
+      "target": "bible+quran+gita+avesta+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+avesta+edda+popol",
+      "target": "bible+quran+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+avesta+edda+tao",
+      "target": "bible+quran+gita+avesta+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+avesta+edda+tao",
+      "target": "bible+quran+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+avesta+popol+tao",
+      "target": "bible+quran+gita+avesta+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+avesta+popol+tao",
+      "target": "bible+quran+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+edda+popol+tao",
+      "target": "bible+quran+tripitaka+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+edda+popol+tao",
+      "target": "bible+quran+gita+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+edda+popol+tao",
+      "target": "bible+quran+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+edda",
+      "target": "bible+quran+tripitaka+gita+avesta+edda",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+edda",
+      "target": "bible+tripitaka+gita+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+edda",
+      "target": "bible+tripitaka+gita+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+popol",
+      "target": "bible+tripitaka+gita+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+popol",
+      "target": "bible+tripitaka+gita+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+tao",
+      "target": "bible+tripitaka+gita+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda+popol",
+      "target": "bible+quran+tripitaka+gita+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda+popol",
+      "target": "bible+tripitaka+gita+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda+popol",
+      "target": "bible+tripitaka+gita+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda+tao",
+      "target": "bible+quran+tripitaka+gita+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda+tao",
+      "target": "bible+tripitaka+gita+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+gita+popol+tao",
+      "target": "bible+quran+tripitaka+gita+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+gita+popol+tao",
+      "target": "bible+tripitaka+gita+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+avesta+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda+popol",
+      "target": "bible+tripitaka+gita+avesta+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda+popol",
+      "target": "bible+tripitaka+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda+tao",
+      "target": "bible+tripitaka+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+avesta+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+avesta+popol+tao",
+      "target": "bible+tripitaka+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+edda+popol+tao",
+      "target": "bible+quran+tripitaka+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+edda+popol+tao",
+      "target": "bible+tripitaka+gita+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+edda+popol+tao",
+      "target": "bible+tripitaka+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+gita+avesta+edda+popol",
+      "target": "bible+quran+gita+avesta+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+avesta+edda+popol",
+      "target": "bible+tripitaka+gita+avesta+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+avesta+edda+popol",
+      "target": "bible+gita+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+gita+avesta+edda+tao",
+      "target": "bible+quran+gita+avesta+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+avesta+edda+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+avesta+edda+tao",
+      "target": "bible+gita+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+gita+avesta+popol+tao",
+      "target": "bible+quran+gita+avesta+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+avesta+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+avesta+popol+tao",
+      "target": "bible+gita+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+gita+edda+popol+tao",
+      "target": "bible+quran+gita+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+edda+popol+tao",
+      "target": "bible+tripitaka+gita+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+gita+edda+popol+tao",
+      "target": "bible+gita+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+avesta+edda+popol+tao",
+      "target": "bible+quran+avesta+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+avesta+edda+popol+tao",
+      "target": "bible+tripitaka+avesta+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+avesta+edda+popol+tao",
+      "target": "bible+gita+avesta+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+edda",
+      "target": "bible+quran+tripitaka+gita+avesta+edda",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+edda",
+      "target": "quran+tripitaka+gita+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+edda",
+      "target": "quran+tripitaka+gita+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+popol",
+      "target": "quran+tripitaka+gita+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+popol",
+      "target": "quran+tripitaka+gita+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+tao",
+      "target": "quran+tripitaka+gita+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda+popol",
+      "target": "bible+quran+tripitaka+gita+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda+popol",
+      "target": "quran+tripitaka+gita+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda+popol",
+      "target": "quran+tripitaka+gita+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda+tao",
+      "target": "bible+quran+tripitaka+gita+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda+tao",
+      "target": "quran+tripitaka+gita+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+gita+popol+tao",
+      "target": "bible+quran+tripitaka+gita+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+gita+popol+tao",
+      "target": "quran+tripitaka+gita+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+avesta+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda+popol",
+      "target": "quran+tripitaka+gita+avesta+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda+popol",
+      "target": "quran+tripitaka+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda+tao",
+      "target": "quran+tripitaka+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+avesta+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+avesta+popol+tao",
+      "target": "quran+tripitaka+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+edda+popol+tao",
+      "target": "bible+quran+tripitaka+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+edda+popol+tao",
+      "target": "quran+tripitaka+gita+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+tripitaka+edda+popol+tao",
+      "target": "quran+tripitaka+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+gita+avesta+edda+popol",
+      "target": "bible+quran+gita+avesta+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+avesta+edda+popol",
+      "target": "quran+tripitaka+gita+avesta+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+avesta+edda+popol",
+      "target": "quran+gita+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+gita+avesta+edda+tao",
+      "target": "bible+quran+gita+avesta+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+avesta+edda+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+avesta+edda+tao",
+      "target": "quran+gita+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+gita+avesta+popol+tao",
+      "target": "bible+quran+gita+avesta+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+avesta+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+avesta+popol+tao",
+      "target": "quran+gita+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+gita+edda+popol+tao",
+      "target": "bible+quran+gita+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+edda+popol+tao",
+      "target": "quran+tripitaka+gita+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+gita+edda+popol+tao",
+      "target": "quran+gita+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+avesta+edda+popol+tao",
+      "target": "bible+quran+avesta+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+avesta+edda+popol+tao",
+      "target": "quran+tripitaka+avesta+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+avesta+edda+popol+tao",
+      "target": "quran+gita+avesta+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda+popol",
+      "target": "bible+tripitaka+gita+avesta+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda+popol",
+      "target": "quran+tripitaka+gita+avesta+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda+popol",
+      "target": "tripitaka+gita+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda+tao",
+      "target": "tripitaka+gita+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "tripitaka+gita+avesta+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+avesta+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+avesta+popol+tao",
+      "target": "tripitaka+gita+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "tripitaka+gita+edda+popol+tao",
+      "target": "bible+tripitaka+gita+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+edda+popol+tao",
+      "target": "quran+tripitaka+gita+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+gita+edda+popol+tao",
+      "target": "tripitaka+gita+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "tripitaka+avesta+edda+popol+tao",
+      "target": "bible+tripitaka+avesta+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+avesta+edda+popol+tao",
+      "target": "quran+tripitaka+avesta+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "tripitaka+avesta+edda+popol+tao",
+      "target": "tripitaka+gita+avesta+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "gita+avesta+edda+popol+tao",
+      "target": "bible+gita+avesta+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "gita+avesta+edda+popol+tao",
+      "target": "quran+gita+avesta+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "gita+avesta+edda+popol+tao",
+      "target": "tripitaka+gita+avesta+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+edda",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+edda",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+edda+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+edda+popol",
+      "target": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+edda+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+edda+tao",
+      "target": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+popol+tao",
+      "target": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+tripitaka+edda+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+gita+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+avesta+edda+popol",
+      "target": "bible+quran+gita+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+gita+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+avesta+edda+tao",
+      "target": "bible+quran+gita+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+gita+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+avesta+popol+tao",
+      "target": "bible+quran+gita+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+gita+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+gita+edda+popol+tao",
+      "target": "bible+quran+gita+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+avesta+edda+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+quran+avesta+edda+popol+tao",
+      "target": "bible+quran+gita+avesta+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+edda+popol",
+      "target": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+edda+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+gita+edda+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+tripitaka+avesta+edda+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+gita+avesta+edda+popol+tao",
+      "target": "bible+quran+gita+avesta+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+gita+avesta+edda+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+edda+popol",
+      "target": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+edda+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+gita+edda+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda+popol+tao",
+      "target": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+tripitaka+avesta+edda+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "quran+gita+avesta+edda+popol+tao",
+      "target": "bible+quran+gita+avesta+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "quran+gita+avesta+edda+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda+popol+tao",
+      "target": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "bible"
+    },
+    {
+      "source": "tripitaka+gita+avesta+edda+popol+tao",
+      "target": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+edda+popol",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "tao"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+edda+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "popol"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+avesta+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "edda"
+    },
+    {
+      "source": "bible+quran+tripitaka+gita+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "avesta"
+    },
+    {
+      "source": "bible+quran+tripitaka+avesta+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "gita"
+    },
+    {
+      "source": "bible+quran+gita+avesta+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "tripitaka"
+    },
+    {
+      "source": "bible+tripitaka+gita+avesta+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "quran"
+    },
+    {
+      "source": "quran+tripitaka+gita+avesta+edda+popol+tao",
+      "target": "bible+quran+tripitaka+gita+avesta+edda+popol+tao",
+      "added": "bible"
+    }
+  ]
+}

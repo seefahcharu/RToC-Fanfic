@@ -10,6 +10,11 @@ A Tao Te Ching translator dies, wakes in the Head Realm, and discovers that the 
 | --- | --- |
 | `genesis.md` | The original chat log where the AU was pitched. Kept as the seed document. |
 | `00-bible.md` | Story bible: cast, the seven books, the Future King, the Guide, the prophecy, and the rules of manifestation. |
+| `book-graph.md` | The complete pairwise book graph: eight nodes, twenty-eight argument edges, and `8! = 40,320` possible readings. |
+| `book-graph.json` | The same graph as structured data, including factorial reading counts and a pointer to the lattice. |
+| `book-combinatorics.md` | The full Boolean lattice: all 256 subsets, 1,024 cover relations, and the scene rules. |
+| `book-combinatorics.json` | Structured subsets and covers, generated from `book-graph.json`. |
+| `build_book_combinatorics.py` | Regenerates the combinatorics from the base graph. |
 | `01-the-book-in-the-ribs.md` | Chapter one. |
 | `02-the-man-upstairs.md` | Chapter two. |
 | `03-the-still-small-voice.md` | Chapter three. The Taxidermists arrive to file the miracle, and a voice they cannot index refuses them. |
@@ -22,11 +27,13 @@ A Tao Te Ching translator dies, wakes in the Head Realm, and discovers that the 
 
 1. `genesis.md` — the pitch.
 2. `00-bible.md` — the rules.
-3. `01-the-book-in-the-ribs.md`
-4. `02-the-man-upstairs.md`
-5. `03-the-still-small-voice.md`
-6. `04-the-assembly-of-no-self.md`
-7. `01a-primary-anchors.md` — the sources the books are actually quoting.
+3. `book-graph.md` — the pairwise arguments.
+4. `book-combinatorics.md` — the full subset lattice.
+5. `01-the-book-in-the-ribs.md`
+6. `02-the-man-upstairs.md`
+7. `03-the-still-small-voice.md`
+8. `04-the-assembly-of-no-self.md`
+9. `01a-primary-anchors.md` — the sources the books are actually quoting.
 
 The generated verses are drafts, not scripture. Each one carries a critic's weak line and a demand for revision. In-world, that is an argument about the verse, not a production defect.
 

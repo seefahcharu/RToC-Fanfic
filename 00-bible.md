@@ -61,6 +61,14 @@ The book chose him because he already knew how to be a vessel: he had spent year
 
 ## 4. The seven books of the current cycle
 
+### The books are nodes
+
+The books are not a list of factions. They are nodes in a dense jurisdictional graph. Every book has an edge to every other book; the edge is the argument between them, not a synthesis. The Tao Te Ching is the eighth node, and its edges are mostly refusals.
+
+The full graph is in `book-graph.md`. The machine-readable version is `book-graph.json`. It has eight nodes, twenty-eight undirected argument edges, and a density of 1.0. The number of possible ordered readings is `8! = 40,320`; the Palace can file the edges, but not the orders. A scene should sit on an edge, not inside a single book.
+
+Pairwise is only rank 2. The complete structure is the Boolean lattice B8 in `book-combinatorics.md`: 256 subsets, 255 nonempty jurisdictions, 1,024 cover relations, and 109,601 ordered selections. The empty set is the unindexed jurisdiction the Palace cannot see. A cover is the moment one book enters or leaves; ascending asserts, descending subtracts. A scene should change rank, not merely occupy one.
+
 ### The Bible
 - **Carrier:** Baek Seo-ah, hospice nurse.
 - **Domain:** personal address, grace, resurrection, the Word.
@@ -245,6 +253,7 @@ The seven books try to name the Tao. The Tao names nothing. The Head Realm opens
 ## 10. Rules for writing this story
 
 - Do not merge the religions. The Bible names a Person; the Tao refuses to name; the Quran commands; the Buddha empties. Keep the disagreements visible.
+- Treat the books as nodes. Every chapter should put at least two books on the same edge. If a scene only uses one book, it is worldbuilding, not plot.
 - Do not make the Tao Te Ching a power fantasy. It wins by subtraction, refusal, and uselessness.
 - Do not make the Christian God a bigger cultivator. He is not in the pond. The horror is that the cultivators try to classify Him and fail.
 - Keep the Lovecraftian horror in **jurisdiction**, not tentacles.
