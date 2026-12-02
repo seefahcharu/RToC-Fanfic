@@ -20,6 +20,12 @@ Short quotations from the books that the Enders carry. They are here so the stor
 >
 > *Thirty spokes share one hub; it is the empty space that makes the wheel useful.*
 
+**Chapter 14**
+
+> 視之不見名曰夷，聽之不聞名曰希，搏之不得名曰微。
+>
+> *Looked at and not seen: called the invisible. Listened for and not heard: called the inaudible. Grasped at and not held: called the subtle.*
+
 **Chapter 25**
 
 > 有物混成，先天地生。寂兮寥兮，獨立而不改，周行而不殆，可以為天下母。吾不知其名，字之曰道，強為之名曰大。
@@ -74,6 +80,14 @@ Short quotations from the books that the Enders carry. They are here so the stor
 
 > And God said unto Moses, I AM THAT I AM.
 
+**1 Kings 19:11–12**
+
+> And, behold, the LORD passed by, and a great and strong wind rent the mountains, and brake in pieces the rocks before the LORD; but the LORD was not in the wind: and after the wind an earthquake; but the LORD was not in the earthquake: and after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice.
+
+**Psalm 46:10**
+
+> Be still, and know that I am God.
+
 **John 1:1**
 
 > In the beginning was the Word, and the Word was with God, and the Word was God.
@@ -93,6 +107,10 @@ Short quotations from the books that the Enders carry. They are here so the stor
 **1 Corinthians 13:12**
 
 > For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.
+
+**1 Corinthians 15:55**
+
+> O death, where is thy sting? O grave, where is thy victory?
 
 ---
 

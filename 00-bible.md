@@ -228,7 +228,7 @@ The prophecy makes Han Yul a **target**. The seven books hear a rival canon. The
 ## 9. Arc
 
 ### Act I: The Extra
-Han Yul dies, wakes in the Head Realm, performs his first subtraction, meets the Guide, and learns that the seven books have noticed him. The Future King withdraws. Han Yul tries to hide. The Head Realm hunts importance; he survives by being useless.
+Han Yul dies, wakes in the Head Realm, performs his first subtraction, meets the Guide, and learns that the seven books have noticed him. The Future King withdraws. The Taxidermists arrive to file the miracle, and a voice they cannot index refuses them. Han Yul tries to hide. The Head Realm hunts importance; he survives by being useless.
 
 ### Act II: The Council of Books
 The seven Enders meet at the Council of Books, a neutral ground that is actually a trap. Each book manifests. Han Yul refuses to manifest. They think he is a fraud. A city is destroyed by a jurisdictional overlap. Han Yul subtracts the name of the disaster, saving thousands, and loses his own name in the process. The Guide reveals the previous Eighth and why she chose erasure. The Future King returns, offers Han Yul a fate, and is refused.
