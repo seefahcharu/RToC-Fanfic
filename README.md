@@ -4,6 +4,10 @@ A fictional worldbuilding extension of the novel *A Regressor's Tale of Cultivat
 
 A Tao Te Ching translator dies, wakes in the Head Realm, and discovers that the book under his ribs removes names. The cultivation world runs on names. He carries a book that takes them.
 
+## Repository status
+
+**Private and closed-source.** © seefahcharu. No license is granted for redistribution, republication, or reuse. The underlying *A Regressor's Tale of Cultivation* setting remains the property of its original author; this is unauthorised fan work.
+
 ## What is here
 
 | Path | What it is |
