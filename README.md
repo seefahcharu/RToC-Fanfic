@@ -10,6 +10,10 @@ A Tao Te Ching translator dies, wakes in the Head Realm, and discovers that the 
 | --- | --- |
 | `genesis.md` | The original chat log where the AU was pitched. Kept as the seed document. |
 | `00-bible.md` | Story bible: cast, the seven books, the Future King, the Guide, the prophecy, and the rules of manifestation. |
+| `00b-the-ledger-of-subtractions.md` | Author's continuity ledger: what counts as a name, what each subtraction has cost, and which words are still at risk. |
+| `00c-the-eight-voices.md` | The Palace's Form 8-V: the seven carriers and the Eighth file readings of the still small voice, each in its book's own rhetoric. A craft appendix and an interlude. |
+| `00d-the-whiteness-of-the-label.md` | The same argument in the mode of the nineteenth-century encyclopedic novel: etymology, extracts, a cetology of names, a sermon, a doubloon, a crew, a chase. A Melvillean appendix with an Appraiser's ledger of fixes. |
+| `CRITIQUE.md` | Craft and continuity critique of Chapters 1–4, with a prioritized fix list and notes from the poetry-engine run. |
 | `book-graph.md` | The complete pairwise book graph: eight nodes, twenty-eight argument edges, and `8! = 40,320` possible readings. |
 | `book-graph.json` | The same graph as structured data, including factorial reading counts and a pointer to the lattice. |
 | `book-combinatorics.md` | The semantic Boolean lattice: 256 named jurisdictions, 1,024 two-way covers, and the scene rules. |
@@ -33,9 +37,13 @@ A Tao Te Ching translator dies, wakes in the Head Realm, and discovers that the 
 6. `02-the-man-upstairs.md`
 7. `03-the-still-small-voice.md`
 8. `04-the-assembly-of-no-self.md`
-9. `01a-primary-anchors.md` — the sources the books are actually quoting.
+9. `00b-the-ledger-of-subtractions.md` — what the magic has cost so far.
+10. `00c-the-eight-voices.md` — the eight readings, after Chapter Three.
+11. `00d-the-whiteness-of-the-label.md` — the same argument as an encyclopedic chase, with the eight books in the rigging.
+12. `01a-primary-anchors.md` — the sources the books are actually quoting.
+13. `CRITIQUE.md` — the edit pass, with priorities.
 
-The generated verses are drafts, not scripture. Each one carries a critic's weak line and a demand for revision. In-world, that is an argument about the verse, not a production defect.
+The generated verses are drafts, not scripture. Each one carries a critic's weak line and a demand for revision. In-world, that is an argument about the verse, not a production defect. There are ten drafts in `verses/`; the first five are quoted in the manuscript, the last five are available for Act II, and *The Blank Label* is quoted in `00d-the-whiteness-of-the-label.md`.
 
 ## The engine
 

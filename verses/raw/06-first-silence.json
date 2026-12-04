@@ -1,0 +1,342 @@
+{
+  "poem": {
+    "shelf": "h0950-w2-s28-b0055-p055",
+    "lens": "tension",
+    "tone": "prophetic",
+    "refrain": "Guest of everything, owner of none.",
+    "stanzas": [
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The first silence was a road, yet it was a load.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "OW1 D",
+            "refrain": false
+          },
+          {
+            "text": "The pattern is a cage that remembers the chain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The dark is not a punishment, only a page.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "EY1 JH",
+            "refrain": false
+          },
+          {
+            "text": "The note splits in two and the two become rain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The man with the sword has forgotten the steel.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "IY1 L",
+            "refrain": false
+          },
+          {
+            "text": "A spiritual root is a fire in the blood.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "AH1 D",
+            "refrain": false
+          },
+          {
+            "text": "The tweezers are quick, yet they open the chest.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EH1 S T",
+            "refrain": false
+          },
+          {
+            "text": "The hungry will call it a gift from the mud.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "AH1 D",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The cross is a door that was opened by blood.",
+            "stage": "divine",
+            "tradition": "christ",
+            "rhyme": "AH1 D",
+            "refrain": false
+          },
+          {
+            "text": "The wound is not yours, and the medicine is plain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "It does not command; it makes room for the new.",
+            "stage": "divine",
+            "tradition": "dao",
+            "rhyme": "UW1",
+            "refrain": false
+          },
+          {
+            "text": "The raft is still floating; the shore is the rain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "ABAC",
+        "lines": [
+          {
+            "text": "The guest in the glass is a river that glows.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "OW1 Z",
+            "refrain": false
+          },
+          {
+            "text": "The loan is not mine, yet the jar is gold.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "OW1 L D",
+            "refrain": false
+          },
+          {
+            "text": "The rain comes back as a river that glows.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "OW1 Z",
+            "refrain": false
+          },
+          {
+            "text": "Guest of everything, owner of none.",
+            "stage": "return",
+            "tradition": "refrain",
+            "rhyme": "AH1 N",
+            "refrain": true
+          }
+        ]
+      }
+    ],
+    "text": "The first silence was a road, yet it was a load.\nThe pattern is a cage that remembers the chain.\nThe dark is not a punishment, only a page.\nThe note splits in two and the two become rain.\n\nThe man with the sword has forgotten the steel.\nA spiritual root is a fire in the blood.\nThe tweezers are quick, yet they open the chest.\nThe hungry will call it a gift from the mud.\n\nThe cross is a door that was opened by blood.\nThe wound is not yours, and the medicine is plain.\nIt does not command; it makes room for the new.\nThe raft is still floating; the shore is the rain.\n\nThe guest in the glass is a river that glows.\nThe loan is not mine, yet the jar is gold.\nThe rain comes back as a river that glows.\nGuest of everything, owner of none."
+  },
+  "critique": {
+    "total": 92.85,
+    "components": {
+      "emotional_resonance": 0.95,
+      "imagery": 0.918,
+      "musicality": 0.962,
+      "coherence": 0.99,
+      "economy": 0.78
+    },
+    "weights": {
+      "emotional_resonance": 0.25,
+      "imagery": 0.2,
+      "musicality": 0.2,
+      "coherence": 0.2,
+      "economy": 0.15
+    },
+    "penalties": [],
+    "line_scores": [
+      {
+        "line": 1,
+        "text": "The first silence was a road, yet it was a load.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 2,
+        "text": "The pattern is a cage that remembers the chain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 3,
+        "text": "The dark is not a punishment, only a page.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 4,
+        "text": "The note splits in two and the two become rain.",
+        "score": 0.65,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 5,
+        "text": "The man with the sword has forgotten the steel.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 6,
+        "text": "A spiritual root is a fire in the blood.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 7,
+        "text": "The tweezers are quick, yet they open the chest.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 8,
+        "text": "The hungry will call it a gift from the mud.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 9,
+        "text": "The cross is a door that was opened by blood.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 10,
+        "text": "The wound is not yours, and the medicine is plain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 11,
+        "text": "It does not command; it makes room for the new.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 12,
+        "text": "The raft is still floating; the shore is the rain.",
+        "score": 0.73,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 13,
+        "text": "The guest in the glass is a river that glows.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 14,
+        "text": "The loan is not mine, yet the jar is gold.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 15,
+        "text": "The rain comes back as a river that glows.",
+        "score": 0.65,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 16,
+        "text": "Guest of everything, owner of none.",
+        "score": 0.78,
+        "reasons": []
+      }
+    ],
+    "weakest_line": {
+      "line": 11,
+      "text": "It does not command; it makes room for the new.",
+      "score": 0.63,
+      "reasons": []
+    },
+    "demands": [
+      "Line 11 is the weakest: “It does not command; it makes room for the new.” — it carries no image and no turn. Replace it or cut it."
+    ],
+    "notes": [
+      "Strongest line: 6 — “A spiritual root is a fire in the blood.”.",
+      "Concrete images: blood, cage, chain, chest, cross, dark, door, fire.",
+      "The disagreement survives: buddha, christ, dao.",
+      "The quatrains scan and the rhymes answer.",
+      "The draft is lean; few lines repeat themselves."
+    ]
+  },
+  "brief": {
+    "shelf": {
+      "hexagon": 950,
+      "wall": 2,
+      "shelf": 28,
+      "book": 55,
+      "page": 55,
+      "label": "h0950-w2-s28-b0055-p055"
+    },
+    "seed": 16784094294192374251,
+    "lens": "tension",
+    "tone": "prophetic",
+    "voice": "tourist",
+    "form": "quatrain_refrain",
+    "refrain": "Guest of everything, owner of none.",
+    "arc": [
+      [
+        "nothing",
+        "strings"
+      ],
+      [
+        "cosmos",
+        "life"
+      ],
+      [
+        "divine"
+      ],
+      [
+        "vessel",
+        "return"
+      ]
+    ],
+    "images": [
+      "margin",
+      "ledger",
+      "unlit dark",
+      "firmament",
+      "valley",
+      "sea"
+    ],
+    "tensions": [
+      "name",
+      "power",
+      "suffering",
+      "destination",
+      "prophecy"
+    ],
+    "instruction": "Write a poem from The Eighth Book: four quatrains, a refrain at the end.\nTone: prophetic. Declarative, public, and costly. Announce, do not argue. Every claim must name a concrete thing it puts at risk.\nVoice: The Translator. A temporary reader carried through the Head Realm: a guest, not a proprietor. He translated the book that refuses translation. The book reads him back.\nArc: nothing/strings -> cosmos/life -> the divine question -> vessel/return.\nDoctrine: Hold at least two traditions in view. Do not reconcile them into one wisdom. The Dao has no lord; the Buddha's nirvana is not a throne; the Christian God is a person who speaks. Keep the disagreement visible.\nQuestion under the poem: Is the world a ledger of names or a field of empty phenomena? Is power taking, emptying, or given? Is suffering a knot of craving, a sign of separation, or a cross to carry? Does the journey end in the Way, in extinguishment, or in a personal home? Who has the right to speak for the ground of being?\nUse at least three concrete images. Do not end on an abstraction.\nImages available: margin, ledger, unlit dark, firmament, valley, sea.\nRefrain (use verbatim as the last line): Guest of everything, owner of none.\nForbidden: ancient wisdom; cosmic dance; dance of the cosmos; eternal tapestry; tapestry of existence; in the grand scheme; whispers of the universe; the universe whispers.\nEvery line must be sayable aloud in one breath. No line longer than thirteen syllables."
+  },
+  "archive": {
+    "backend": "dict fallback",
+    "cells_filled": 1,
+    "capacity": 96,
+    "coverage": 0.01,
+    "qd_score": 92.85,
+    "best_score": 92.85,
+    "best_shelf": "h0950-w2-s28-b0055-p055",
+    "best_text": "The first silence was a road, yet it was a load.\nThe pattern is a cage that remembers the chain.\nThe dark is not a punishment, only a page.\nThe note splits in two and the two become rain.\n\nThe man with the sword has forgotten the steel.\nA spiritual root is a fire in the blood.\nThe tweezers are quick, yet they open the chest.\nThe hungry will call it a gift from the mud.\n\nThe cross is a door that was opened by blood.\nThe wound is not yours, and the medicine is plain.\nIt does not command; it makes room for the new.\nThe raft is still floating; the shore is the rain.\n\nThe guest in the glass is a river that glows.\nThe loan is not mine, yet the jar is gold.\nThe rain comes back as a river that glows.\nGuest of everything, owner of none."
+  },
+  "evaluated": 64,
+  "improved": 3
+}

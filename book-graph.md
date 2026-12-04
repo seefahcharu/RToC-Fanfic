@@ -157,6 +157,8 @@ The full treatment is in `book-combinatorics.md`; the structured version is `boo
 2. Read the edge between them.
 3. Put a character from one node in a scene governed by the other.
 4. Do not resolve the edge. Resolve the scene.
+5. For a worked example of all eight books arguing in their own rhetoric, see `00c-the-eight-voices.md`.
+6. For the same argument rendered as an encyclopedic chase — cetology, sermon, doubloon, crew — see `00d-the-whiteness-of-the-label.md`.
 
 A scene that uses one book is exposition. A scene that uses two is plot. A scene that uses three is a jurisdictional crisis. Four or more books belong to the lattice, not the pairwise graph; see `book-combinatorics.md`.
 

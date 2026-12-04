@@ -1,0 +1,342 @@
+{
+  "poem": {
+    "shelf": "h0460-w3-s09-b0017-p107",
+    "lens": "tension",
+    "tone": "prophetic",
+    "refrain": "What I was given, I was given as bread.",
+    "stanzas": [
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "Only a room with a chair and no love.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "AH1 V",
+            "refrain": false
+          },
+          {
+            "text": "The note splits in two and the two become rain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "No hand has turned the page, yet it has no age.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "EY1 JH",
+            "refrain": false
+          },
+          {
+            "text": "The pattern is a cage that remembers the chain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The tweezers are quick, yet they open the chest.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EH1 S T",
+            "refrain": false
+          },
+          {
+            "text": "The hungry will call it a gift from the mud.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "AH1 D",
+            "refrain": false
+          },
+          {
+            "text": "The world is a ledger, yet the sword can take.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EY1 K",
+            "refrain": false
+          },
+          {
+            "text": "A spiritual root is a fire in the blood.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "AH1 D",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The soft grass survives when the hard stone is broken.",
+            "stage": "divine",
+            "tradition": "dao",
+            "rhyme": "OW1 K AH0 N",
+            "refrain": false
+          },
+          {
+            "text": "The raft is still floating; the shore is the rain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The Lord is not a bigger flame.",
+            "stage": "divine",
+            "tradition": "christ",
+            "rhyme": "EY1 M",
+            "refrain": false
+          },
+          {
+            "text": "The wound is not yours, and the medicine is plain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "ABAC",
+        "lines": [
+          {
+            "text": "The guest in the glass is a river that glows.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "OW1 Z",
+            "refrain": false
+          },
+          {
+            "text": "The road was not mine, but the walking was real.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "IY1 L",
+            "refrain": false
+          },
+          {
+            "text": "The rain comes back as a river that glows.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "OW1 Z",
+            "refrain": false
+          },
+          {
+            "text": "What I was given, I was given as bread.",
+            "stage": "return",
+            "tradition": "refrain",
+            "rhyme": "EH1 D",
+            "refrain": true
+          }
+        ]
+      }
+    ],
+    "text": "Only a room with a chair and no love.\nThe note splits in two and the two become rain.\nNo hand has turned the page, yet it has no age.\nThe pattern is a cage that remembers the chain.\n\nThe tweezers are quick, yet they open the chest.\nThe hungry will call it a gift from the mud.\nThe world is a ledger, yet the sword can take.\nA spiritual root is a fire in the blood.\n\nThe soft grass survives when the hard stone is broken.\nThe raft is still floating; the shore is the rain.\nThe Lord is not a bigger flame.\nThe wound is not yours, and the medicine is plain.\n\nThe guest in the glass is a river that glows.\nThe road was not mine, but the walking was real.\nThe rain comes back as a river that glows.\nWhat I was given, I was given as bread."
+  },
+  "critique": {
+    "total": 91.12,
+    "components": {
+      "emotional_resonance": 0.95,
+      "imagery": 0.923,
+      "musicality": 0.947,
+      "coherence": 0.91,
+      "economy": 0.785
+    },
+    "weights": {
+      "emotional_resonance": 0.25,
+      "imagery": 0.2,
+      "musicality": 0.2,
+      "coherence": 0.2,
+      "economy": 0.15
+    },
+    "penalties": [],
+    "line_scores": [
+      {
+        "line": 1,
+        "text": "Only a room with a chair and no love.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 2,
+        "text": "The note splits in two and the two become rain.",
+        "score": 0.65,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 3,
+        "text": "No hand has turned the page, yet it has no age.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 4,
+        "text": "The pattern is a cage that remembers the chain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 5,
+        "text": "The tweezers are quick, yet they open the chest.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 6,
+        "text": "The hungry will call it a gift from the mud.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 7,
+        "text": "The world is a ledger, yet the sword can take.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 8,
+        "text": "A spiritual root is a fire in the blood.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 9,
+        "text": "The soft grass survives when the hard stone is broken.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 10,
+        "text": "The raft is still floating; the shore is the rain.",
+        "score": 0.73,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 11,
+        "text": "The Lord is not a bigger flame.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 12,
+        "text": "The wound is not yours, and the medicine is plain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 13,
+        "text": "The guest in the glass is a river that glows.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 14,
+        "text": "The road was not mine, but the walking was real.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 15,
+        "text": "The rain comes back as a river that glows.",
+        "score": 0.65,
+        "reasons": [
+          "repeats rain"
+        ]
+      },
+      {
+        "line": 16,
+        "text": "What I was given, I was given as bread.",
+        "score": 0.78,
+        "reasons": []
+      }
+    ],
+    "weakest_line": {
+      "line": 11,
+      "text": "The Lord is not a bigger flame.",
+      "score": 0.63,
+      "reasons": []
+    },
+    "demands": [
+      "Line 11 is the weakest: “The Lord is not a bigger flame.” — it carries no image and no turn. Replace it or cut it."
+    ],
+    "notes": [
+      "Strongest line: 8 — “A spiritual root is a fire in the blood.”.",
+      "Concrete images: blood, bread, cage, chain, chair, chest, fire, flame.",
+      "The disagreement survives: buddha, christ, dao.",
+      "The quatrains scan and the rhymes answer.",
+      "The draft is lean; few lines repeat themselves."
+    ]
+  },
+  "brief": {
+    "shelf": {
+      "hexagon": 460,
+      "wall": 3,
+      "shelf": 9,
+      "book": 17,
+      "page": 107,
+      "label": "h0460-w3-s09-b0017-p107"
+    },
+    "seed": 3983914905552349475,
+    "lens": "tension",
+    "tone": "prophetic",
+    "voice": "prophet",
+    "form": "quatrain_refrain",
+    "refrain": "What I was given, I was given as bread.",
+    "arc": [
+      [
+        "nothing",
+        "strings"
+      ],
+      [
+        "cosmos",
+        "life"
+      ],
+      [
+        "divine"
+      ],
+      [
+        "vessel",
+        "return"
+      ]
+    ],
+    "images": [
+      "sky",
+      "palace",
+      "white glove",
+      "chord",
+      "loan",
+      "pale sun"
+    ],
+    "tensions": [
+      "name",
+      "power",
+      "suffering",
+      "destination",
+      "prophecy"
+    ],
+    "instruction": "Write a poem from The Eighth Book: four quatrains, a refrain at the end.\nTone: prophetic. Declarative, public, and costly. Announce, do not argue. Every claim must name a concrete thing it puts at risk.\nVoice: The Prophet. A voice that claims Eden, Earth, and the Firmament for the God who made them. The more he speaks for the Lord, the less of his own name remains.\nArc: nothing/strings -> cosmos/life -> the divine question -> vessel/return.\nDoctrine: Hold at least two traditions in view. Do not reconcile them into one wisdom. The Dao has no lord; the Buddha's nirvana is not a throne; the Christian God is a person who speaks. Keep the disagreement visible.\nQuestion under the poem: Is the world a ledger of names or a field of empty phenomena? Is power taking, emptying, or given? Is suffering a knot of craving, a sign of separation, or a cross to carry? Does the journey end in the Way, in extinguishment, or in a personal home? Who has the right to speak for the ground of being?\nUse at least three concrete images. Do not end on an abstraction.\nImages available: sky, palace, white glove, chord, loan, pale sun.\nRefrain (use verbatim as the last line): What I was given, I was given as bread.\nForbidden: ancient wisdom; cosmic dance; dance of the cosmos; eternal tapestry; tapestry of existence; in the grand scheme; whispers of the universe; the universe whispers.\nEvery line must be sayable aloud in one breath. No line longer than thirteen syllables."
+  },
+  "archive": {
+    "backend": "dict fallback",
+    "cells_filled": 1,
+    "capacity": 96,
+    "coverage": 0.01,
+    "qd_score": 91.12,
+    "best_score": 91.12,
+    "best_shelf": "h0460-w3-s09-b0017-p107",
+    "best_text": "Only a room with a chair and no love.\nThe note splits in two and the two become rain.\nNo hand has turned the page, yet it has no age.\nThe pattern is a cage that remembers the chain.\n\nThe tweezers are quick, yet they open the chest.\nThe hungry will call it a gift from the mud.\nThe world is a ledger, yet the sword can take.\nA spiritual root is a fire in the blood.\n\nThe soft grass survives when the hard stone is broken.\nThe raft is still floating; the shore is the rain.\nThe Lord is not a bigger flame.\nThe wound is not yours, and the medicine is plain.\n\nThe guest in the glass is a river that glows.\nThe road was not mine, but the walking was real.\nThe rain comes back as a river that glows.\nWhat I was given, I was given as bread."
+  },
+  "evaluated": 64,
+  "improved": 4
+}

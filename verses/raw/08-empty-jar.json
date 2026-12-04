@@ -1,0 +1,331 @@
+{
+  "poem": {
+    "shelf": "h3522-w1-s08-b0015-p082",
+    "lens": "buddha",
+    "tone": "prophetic",
+    "refrain": "Eden, Earth, Firmament: I am a scroll.",
+    "stanzas": [
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The empty jar was never mine to keep.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "IY1 P",
+            "refrain": false
+          },
+          {
+            "text": "The pattern is a cage that remembers the chain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The dark is not a punishment, only a page.",
+            "stage": "nothing",
+            "tradition": null,
+            "rhyme": "EY1 JH",
+            "refrain": false
+          },
+          {
+            "text": "The note splits in two and the two become rain.",
+            "stage": "strings",
+            "tradition": null,
+            "rhyme": "EY1 N",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The fields go gray and the road is thinned.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "IH1 N D",
+            "refrain": false
+          },
+          {
+            "text": "The curator's gloves are learning to pass.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "AE1 S",
+            "refrain": false
+          },
+          {
+            "text": "The tweezers are quick, yet they open the chest.",
+            "stage": "life",
+            "tradition": null,
+            "rhyme": "EH1 S T",
+            "refrain": false
+          },
+          {
+            "text": "The bone-colored sky is a lid on the grass.",
+            "stage": "cosmos",
+            "tradition": null,
+            "rhyme": "AE1 S",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "XAXA",
+        "lines": [
+          {
+            "text": "The self is a knot in the rope of desire.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "AY1 ER0",
+            "refrain": false
+          },
+          {
+            "text": "Form is a bowl, yet a stone is inside.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "AY1 D",
+            "refrain": false
+          },
+          {
+            "text": "The wound is not yours, and the medicine is plain.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "EY1 N",
+            "refrain": false
+          },
+          {
+            "text": "The raft is abandoned; the river is wide.",
+            "stage": "divine",
+            "tradition": "buddha",
+            "rhyme": "AY1 D",
+            "refrain": false
+          }
+        ]
+      },
+      {
+        "scheme": "ABAC",
+        "lines": [
+          {
+            "text": "It turns in the dark and it reads by its light.",
+            "stage": "vessel",
+            "tradition": null,
+            "rhyme": "AY1 T",
+            "refrain": false
+          },
+          {
+            "text": "I do not look back at the door or the floor.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "AO1 R",
+            "refrain": false
+          },
+          {
+            "text": "The shelf is a rib and the rib is a light.",
+            "stage": "return",
+            "tradition": null,
+            "rhyme": "AY1 T",
+            "refrain": false
+          },
+          {
+            "text": "Eden, Earth, Firmament: I am a scroll.",
+            "stage": "return",
+            "tradition": "refrain",
+            "rhyme": "OW1 L",
+            "refrain": true
+          }
+        ]
+      }
+    ],
+    "text": "The empty jar was never mine to keep.\nThe pattern is a cage that remembers the chain.\nThe dark is not a punishment, only a page.\nThe note splits in two and the two become rain.\n\nThe fields go gray and the road is thinned.\nThe curator's gloves are learning to pass.\nThe tweezers are quick, yet they open the chest.\nThe bone-colored sky is a lid on the grass.\n\nThe self is a knot in the rope of desire.\nForm is a bowl, yet a stone is inside.\nThe wound is not yours, and the medicine is plain.\nThe raft is abandoned; the river is wide.\n\nIt turns in the dark and it reads by its light.\nI do not look back at the door or the floor.\nThe shelf is a rib and the rib is a light.\nEden, Earth, Firmament: I am a scroll."
+  },
+  "critique": {
+    "total": 90.58,
+    "components": {
+      "emotional_resonance": 0.95,
+      "imagery": 0.934,
+      "musicality": 0.931,
+      "coherence": 0.86,
+      "economy": 0.822
+    },
+    "weights": {
+      "emotional_resonance": 0.25,
+      "imagery": 0.2,
+      "musicality": 0.2,
+      "coherence": 0.2,
+      "economy": 0.15
+    },
+    "penalties": [],
+    "line_scores": [
+      {
+        "line": 1,
+        "text": "The empty jar was never mine to keep.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 2,
+        "text": "The pattern is a cage that remembers the chain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 3,
+        "text": "The dark is not a punishment, only a page.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 4,
+        "text": "The note splits in two and the two become rain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 5,
+        "text": "The fields go gray and the road is thinned.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 6,
+        "text": "The curator's gloves are learning to pass.",
+        "score": 0.63,
+        "reasons": []
+      },
+      {
+        "line": 7,
+        "text": "The tweezers are quick, yet they open the chest.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 8,
+        "text": "The bone-colored sky is a lid on the grass.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 9,
+        "text": "The self is a knot in the rope of desire.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 10,
+        "text": "Form is a bowl, yet a stone is inside.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 11,
+        "text": "The wound is not yours, and the medicine is plain.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 12,
+        "text": "The raft is abandoned; the river is wide.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 13,
+        "text": "It turns in the dark and it reads by its light.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 14,
+        "text": "I do not look back at the door or the floor.",
+        "score": 0.71,
+        "reasons": []
+      },
+      {
+        "line": 15,
+        "text": "The shelf is a rib and the rib is a light.",
+        "score": 0.79,
+        "reasons": []
+      },
+      {
+        "line": 16,
+        "text": "Eden, Earth, Firmament: I am a scroll.",
+        "score": 0.78,
+        "reasons": []
+      }
+    ],
+    "weakest_line": {
+      "line": 1,
+      "text": "The empty jar was never mine to keep.",
+      "score": 0.63,
+      "reasons": []
+    },
+    "demands": [
+      "Line 1 is the weakest: “The empty jar was never mine to keep.” — it carries no image and no turn. Replace it or cut it."
+    ],
+    "notes": [
+      "Strongest line: 8 — “The bone-colored sky is a lid on the grass.”.",
+      "Concrete images: bone, bowl, cage, chain, chest, dark, door, field.",
+      "The quatrains scan and the rhymes answer.",
+      "The draft is lean; few lines repeat themselves."
+    ]
+  },
+  "brief": {
+    "shelf": {
+      "hexagon": 3522,
+      "wall": 1,
+      "shelf": 8,
+      "book": 15,
+      "page": 82,
+      "label": "h3522-w1-s08-b0015-p082"
+    },
+    "seed": 9944178143746404947,
+    "lens": "buddha",
+    "tone": "prophetic",
+    "voice": "guide",
+    "form": "quatrain_refrain",
+    "refrain": "Eden, Earth, Firmament: I am a scroll.",
+    "arc": [
+      [
+        "nothing",
+        "strings"
+      ],
+      [
+        "cosmos",
+        "life"
+      ],
+      [
+        "divine"
+      ],
+      [
+        "vessel",
+        "return"
+      ]
+    ],
+    "images": [
+      "note",
+      "thirst",
+      "empty case",
+      "raft",
+      "grey field",
+      "valley"
+    ],
+    "tensions": [
+      "name"
+    ],
+    "instruction": "Write a poem from The Eighth Book: four quatrains, a refrain at the end.\nTone: prophetic. Declarative, public, and costly. Announce, do not argue. Every claim must name a concrete thing it puts at risk.\nVoice: The Nameless Guest. The previous Eighth, who carried the Tao Te Ching in a failed cycle and chose to be forgotten. She teaches by refusing to be remembered.\nArc: nothing/strings -> cosmos/life -> the divine question -> vessel/return.\nDoctrine: Stay inside Buddhism. Its claim: Suffering arises with craving and clinging. Liberation is the end of that knot, not union with a creator. Destination: Nirvana: the fire goes out. Not a throne, not a return to a creator. Do not let it become another tradition: nirvana is the same as heaven; the Buddha is a mask of Christ; the self survives death unchanged.\nQuestion under the poem: Is the world a ledger of names or a field of empty phenomena?\nUse at least three concrete images. Do not end on an abstraction.\nImages available: note, thirst, empty case, raft, grey field, valley.\nRefrain (use verbatim as the last line): Eden, Earth, Firmament: I am a scroll.\nForbidden: ancient wisdom; cosmic dance; dance of the cosmos; eternal tapestry; tapestry of existence; in the grand scheme; whispers of the universe; the universe whispers.\nEvery line must be sayable aloud in one breath. No line longer than thirteen syllables."
+  },
+  "archive": {
+    "backend": "dict fallback",
+    "cells_filled": 1,
+    "capacity": 96,
+    "coverage": 0.01,
+    "qd_score": 90.58,
+    "best_score": 90.58,
+    "best_shelf": "h3522-w1-s08-b0015-p082",
+    "best_text": "The empty jar was never mine to keep.\nThe pattern is a cage that remembers the chain.\nThe dark is not a punishment, only a page.\nThe note splits in two and the two become rain.\n\nThe fields go gray and the road is thinned.\nThe curator's gloves are learning to pass.\nThe tweezers are quick, yet they open the chest.\nThe bone-colored sky is a lid on the grass.\n\nThe self is a knot in the rope of desire.\nForm is a bowl, yet a stone is inside.\nThe wound is not yours, and the medicine is plain.\nThe raft is abandoned; the river is wide.\n\nIt turns in the dark and it reads by its light.\nI do not look back at the door or the floor.\nThe shelf is a rib and the rib is a light.\nEden, Earth, Firmament: I am a scroll."
+  },
+  "evaluated": 64,
+  "improved": 6
+}
